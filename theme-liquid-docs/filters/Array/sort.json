@@ -1,0 +1,40 @@
+{
+  "category": "array",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "array",
+      "name": "",
+      "description": "",
+      "array_value": "untyped"
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/collections/all",
+      "raw_liquid": "{% assign tags = collection.all_tags | sort %}\n\n{% for tag in tags -%}\n  {{ tag }}\n{%- endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "Sort by an array item property",
+      "description": "You can specify an array item property to sort the array items by. You can sort by any property of the object that you're sorting.\n",
+      "syntax": "array | sort: string",
+      "path": "/collections/all",
+      "raw_liquid": "{% assign products = collection.products | sort: 'price' %}\n\n{% for product in products -%}\n  {{ product.title }}\n{%- endfor %}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Sorts the items in an array in case-sensitive alphabetical, or numerical, order.",
+  "syntax": "array | sort",
+  "name": "sort"
+}

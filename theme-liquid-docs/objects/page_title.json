@@ -1,0 +1,33 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "The `page_title` object can be used to specify the title of page for search engine listings and social media previews.\n\nTo learn about where to edit the title for a page, visit the [Shopify Help Center](https://help.shopify.com/manual/promoting-marketing/seo/adding-keywords#edit-the-title-and-meta-description-for-a-page).",
+  "properties": [],
+  "summary": "The page title of the current page.",
+  "name": "page_title",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": "",
+      "denied_filters": [
+        "escape",
+        "escape_once",
+        "url_escape",
+        "url_param_escape"
+      ]
+    }
+  ]
+}

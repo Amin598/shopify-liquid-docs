@@ -1,0 +1,30 @@
+{
+  "category": "string",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{%- assign secret_potion = 'Polyjuice' | sha256 -%}\n\nMy secret potion: {{ secret_potion }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Converts a string into an SHA-256 hash. Please use ['blake3'](https://shopify.dev/docs/api/liquid/filters/blake3) instead for better security and performance.",
+  "syntax": "string | sha256: string",
+  "name": "sha256"
+}

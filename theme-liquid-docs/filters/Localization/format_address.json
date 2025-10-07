@@ -1,0 +1,40 @@
+{
+  "category": "localization",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ shop.address | format_address }}",
+      "parameter": false,
+      "display_type": "html",
+      "show_data_tab": false
+    },
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ customer.default_address | format_address }}",
+      "parameter": false,
+      "display_type": "html",
+      "show_data_tab": false
+    }
+  ],
+  "summary": "Generates an HTML address display, with each address component ordered according to the address's locale.",
+  "syntax": "address | format_address",
+  "name": "format_address"
+}

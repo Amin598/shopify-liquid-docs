@@ -1,0 +1,30 @@
+{
+  "category": "color",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "number",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ '#EA5AB9' | color_brightness }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Calculates the [perceived brightness](https://www.w3.org/WAI/ER/WD-AERT/#color-contrast) of a given color.",
+  "syntax": "string | color_brightness",
+  "name": "color_brightness"
+}

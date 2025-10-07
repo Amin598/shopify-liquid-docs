@@ -1,0 +1,43 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "brand",
+        "property": "colors"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [],
+  "summary": "The colors defined as part of a store's [brand assets](https://help.shopify.com/manual/promoting-marketing/managing-brand-assets).",
+  "name": "brand_color",
+  "examples": [
+    {
+      "name": "",
+      "description": "To access a brand color, specify the following:\n- The brand color group: either `primary` or `secondary`\n- The color role: Whether the color is a `background` or `foreground` (contrasting) color\n- The 0-based index of the color within the group and role\n",
+      "syntax": "shop.brand.colors.group[index].role",
+      "path": "/",
+      "raw_liquid": "{{ shop.brand.colors.primary[0].background }}\n{{ shop.brand.colors.primary[0].foreground }}\n{{ shop.brand.colors.secondary[0].background }}\n{{ shop.brand.colors.secondary[1].background }}\n{{ shop.brand.colors.secondary[0].foreground }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ]
+}

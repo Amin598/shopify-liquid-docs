@@ -1,0 +1,50 @@
+{
+  "category": "media",
+  "deprecated": true,
+  "deprecation_reason": "The `product_img_url` filter has been replaced by [`image_url`](/docs/api/liquid/filters/image_url).",
+  "description": "This can be the product's `featured_image` or any image from the `images` array.",
+  "parameters": [
+    {
+      "description": "The desired image size.",
+      "name": "size",
+      "positional": true,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "{{ product.featured_image | product_img_url }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "The size parameter",
+      "description": "By default, the `product_img_url` filter returns the `small` version of the image (100 x 100 px). However, you can specify a [size](/docs/api/liquid/filters/img_url#img_url-size).\n",
+      "syntax": "image | product_img_url: string",
+      "path": "/products/health-potion",
+      "raw_liquid": "{{ product.images[0] | product_img_url: 'large' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Returns the [CDN URL](/themes/best-practices/performance/platform#shopify-cdn) for a [product image](/docs/api/liquid/objects/product).",
+  "syntax": "variable | product_img_url",
+  "name": "product_img_url"
+}

@@ -1,0 +1,40 @@
+{
+  "category": "color",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; For accessibility best practices, it's recommended to have a minimum color difference of 500.",
+  "parameters": [
+    {
+      "description": "A color to compare with the provided color.",
+      "name": "color",
+      "positional": true,
+      "required": true,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "number",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ '#720955' | color_difference: '#FFF3F9' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Calculates the [color difference](https://www.w3.org/WAI/ER/WD-AERT/#color-contrast) between two colors.",
+  "syntax": "string | color_difference: string",
+  "name": "color_difference"
+}

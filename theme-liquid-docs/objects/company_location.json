@@ -1,0 +1,194 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "company",
+        "property": "available_locations"
+      },
+      {
+        "object": "customer",
+        "property": "company_available_locations"
+      },
+      {
+        "object": "customer",
+        "property": "current_location"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "To learn about B2B in themes, refer to [Support B2B customers in your theme](/themes/pricing-payments/b2b).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The ID of the location.",
+      "name": "id"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the location.",
+      "name": "name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The external ID of the location.",
+      "name": "external_id"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The URL to set the location as the current location for the customer.",
+      "name": "url_to_set_as_current"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if the location is currently selected. Returns `false` if not.",
+      "name": "current?"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "company",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The company that the location is associated with.",
+      "name": "company"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "company_address",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The address of the location.",
+      "name": "shipping_address"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The tax ID of the location.",
+      "name": "tax_registration_id"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "&gt; Tip:\n&gt; To learn about how to create metafields, refer to [Create and manage metafields](/apps/metafields/manage) or visit\n&gt; the [Shopify Help Center](https://help.shopify.com/manual/metafields).",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "metafield"
+        }
+      ],
+      "summary": "The [metafields](/docs/api/liquid/objects/metafield) applied to the company location.",
+      "name": "metafields"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The account shown will be in the currency associated with the company location’s current context.\nFor example, when browsing a storefront for a company location in the US market, the company location's USD store credit\naccount will be returned. If the company location does not have a USD store credit account `nil` will be returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "store_credit_account",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The store credit account associated with the company location.",
+      "name": "store_credit_account"
+    }
+  ],
+  "summary": "A location of the [company](/docs/api/liquid/objects/company) that a [customer](/docs/api/liquid/objects/customer) is purchasing for.",
+  "name": "company_location",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "customer.company_available_locations[0]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

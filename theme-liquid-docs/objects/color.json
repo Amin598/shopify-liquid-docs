@@ -1,0 +1,245 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "swatch",
+        "property": "color"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; Use [color filters](/docs/api/liquid/filters/color-filters) to modify or extract properties of a `color` object.",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The red component of the color, which is a number between 0 and 255.",
+      "name": "red"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The green component of the color, which is a number between 0 and 255.",
+      "name": "green"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The blue component of the color, which is a number between 0 and 255.",
+      "name": "blue"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The red, green, and blue values of the color, represented as a space-separated string.",
+      "name": "rgb"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The red, green, blue, and alpha values of the color, represented as a\nspace-separated string, with a slash before the alpha channel.",
+      "name": "rgba"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The lightness, chroma, and hue values of the color, represented as a\nspace-separated string.",
+      "name": "oklch"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The lightness, chroma, hue and alpha values of the color, represented as a\nspace-separated string, with a slash before the alpha channel.",
+      "name": "oklcha"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The hue component of the color, which is a number between 0 and 360.",
+      "name": "hue"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The saturation component of the color, which is a number between 0 and 100.",
+      "name": "saturation"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The lightness component of the color, which is a number between 0 and 100.",
+      "name": "lightness"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The alpha component of the color, which is a decimal number between 0.0 and 1.0.",
+      "name": "alpha"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The chroma component of the color, which is a decimal number between 0.0 and 0.5.",
+      "name": "chroma"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The color space of the color. Returns 'srgb' or 'oklch'",
+      "name": "color_space"
+    }
+  ],
+  "summary": "A color from a [`color` setting](/themes/architecture/settings/input-settings#color).",
+  "name": "color",
+  "examples": [
+    {
+      "name": "Referencing color settings directly",
+      "description": "When a color setting is referenced directly, the hexidecimal color code is returned.\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ settings.colors_accent_2 }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "/",
+    "handle": "settings.colors_accent_2",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

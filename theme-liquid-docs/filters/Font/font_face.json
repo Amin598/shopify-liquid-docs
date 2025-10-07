@@ -1,0 +1,48 @@
+{
+  "category": "font",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [
+    {
+      "description": "[string] Customize the [`font_display` property](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display) of the `@font-face` declaration.",
+      "name": "font_display",
+      "positional": false,
+      "required": false,
+      "types": []
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ settings.type_header_font | font_face }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "font_display",
+      "description": "You can include an optional parameter to specify the [`font_display` property](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display) of the `@font_face` declaration.\n",
+      "syntax": "font | font_face: font_display: string",
+      "path": "/",
+      "raw_liquid": "{{ settings.type_header_font | font_face: font_display: 'swap' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": false
+    }
+  ],
+  "summary": "Generates a CSS [`@font_face` declaration](https://developer.mozilla.org/en-US/docs/Web/CSS/%40font-face) to load the provided font.",
+  "syntax": "font | font_face",
+  "name": "font_face"
+}

@@ -1,0 +1,62 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "collection",
+        "property": "sort_options"
+      },
+      {
+        "object": "search",
+        "property": "sort_options"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The name can be edited by merchants in the [language editor](https://help.shopify.com/manual/online-store/themes/customizing-themes/language/change-wording).",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The customer-facing name of the sort option.",
+      "name": "name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "This value is used when assigning the [`collection.sort_by`](/docs/api/liquid/objects/collection#collection-sort_by) and\n[`search.sort_by`](/docs/api/liquid/objects/search#search-sort_by) parameters.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The value of the sort option.",
+      "name": "value"
+    }
+  ],
+  "summary": "A sort option for a collection or search results page.",
+  "name": "sort_option",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": "{\"name\":\"Alphabetically, A-Z\",\"value\":\"title-ascending\"}"
+  },
+  "return_type": []
+}

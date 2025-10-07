@@ -1,0 +1,64 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "filter_value",
+        "property": "display"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": true,
+  "deprecation_reason": "Deprecated in favor of the [swatch](/docs/api/liquid/objects/swatch) drop.",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "colors",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "image",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The type of visual representation.",
+      "name": "type"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "Can be a list of [`colors`](/docs/api/liquid/objects/color) or an [`image`](/docs/api/liquid/objects/image).\nRefer to the [`type`](#filter_value_display-type) property to determine the type of visual representation.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "untyped",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The visual representation.",
+      "name": "value"
+    }
+  ],
+  "summary": "The visual representation of a filter value.",
+  "name": "filter_value_display",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

@@ -1,0 +1,30 @@
+{
+  "category": "string",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ 'test%40test.com' | url_decode }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Decodes any [percent-encoded](https://developer.mozilla.org/en-US/docs/Glossary/percent-encoding) characters\nin a string.",
+  "syntax": "string | url_decode",
+  "name": "url_decode"
+}

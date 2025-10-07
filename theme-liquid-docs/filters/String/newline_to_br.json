@@ -1,0 +1,30 @@
+{
+  "category": "string",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "{{ product.description | newline_to_br }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Converts newlines (`\\n`) in a string to HTML line breaks (`&lt;br&gt;`).",
+  "syntax": "string | newline_to_br",
+  "name": "newline_to_br"
+}

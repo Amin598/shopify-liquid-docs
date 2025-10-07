@@ -1,0 +1,90 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "transaction",
+        "property": "payment_details"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the company that issued the credit card used for the transaction.",
+      "name": "credit_card_company"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The last four digits of the credit card number of the credit card used for the transaction.",
+      "name": "credit_card_last_four_digits"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "All but the last four digits are redacted.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The credit card number of the credit card used for the transaction.",
+      "name": "credit_card_number"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If no gift card was used, then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "gift_card",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The gift card used for the transaction.",
+      "name": "gift_card"
+    }
+  ],
+  "summary": "Information about the payment methods used for a transaction.",
+  "name": "transaction_payment_details",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "customer.orders[4].transactions[0].payment_details",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

@@ -1,0 +1,30 @@
+{
+  "category": "array",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "array",
+      "name": "",
+      "description": "",
+      "array_value": "untyped"
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/collections/sale-potions",
+      "raw_liquid": "{%- assign product_titles = collection.products | map: 'title' -%}\n\n{{ product_titles | join: ', ' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Creates an array of values from a specific property of the items in an array.",
+  "syntax": "array | map: string",
+  "name": "map"
+}

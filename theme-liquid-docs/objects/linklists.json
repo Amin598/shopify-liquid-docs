@@ -1,0 +1,38 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [],
+  "summary": "All of the [menus](https://help.shopify.com/manual/online-store/menus-and-links/drop-down-menus) in a store.",
+  "name": "linklists",
+  "examples": [
+    {
+      "name": "",
+      "description": "You can access a specific menu through the `linklists` object using the menu's [handle](/docs/api/liquid/basics#handles).\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "&lt;!-- Main menu --&gt;\n{% for link in linklists.main-menu.links -%}\n  {{ link.title | link_to: link.url }}\n{%- endfor %}\n\n&lt;!-- Footer menu --&gt;\n{% for link in linklists['footer'].links -%}\n  {{ link.title | link_to: link.url }}\n{%- endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "array",
+      "name": "",
+      "description": "",
+      "array_value": "linklist"
+    }
+  ]
+}

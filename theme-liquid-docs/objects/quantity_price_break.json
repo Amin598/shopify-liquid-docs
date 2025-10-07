@@ -1,0 +1,58 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "variant",
+        "property": "quantity_price_breaks"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The minimum quantity required to qualify for the price break.",
+      "name": "minimum_quantity"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The value is the price in the customer's local (presentment) currency.\n\n&gt; Tip:\n&gt; Use [money filters](/docs/api/liquid/filters/money-filters) to output a formatted price.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The price for the quantity price break once the minimum quantity is met.",
+      "name": "price"
+    }
+  ],
+  "summary": "The per-unit price of a variant when purchasing the minimum quantity or more.",
+  "name": "quantity_price_break",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": "{\"minimum_quantity\":\"10\",\"price\":\"20.00\"}"
+  },
+  "return_type": []
+}

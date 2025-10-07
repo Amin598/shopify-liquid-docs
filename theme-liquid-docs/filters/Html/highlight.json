@@ -1,0 +1,40 @@
+{
+  "category": "html",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [
+    {
+      "description": "The string that you want to highlight.",
+      "name": "highlighted_term",
+      "positional": true,
+      "required": true,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/search?q=love",
+      "raw_liquid": "{% for item in search.results %}\n  {% if item.object_type == 'product' %}\n    {{ item.description | highlight: search.terms }}\n  {% else %}\n    {{ item.content | highlight: search.terms }}\n  {% endif %}\n{% endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Wraps all instances of a specific string, within a given string, with an HTML `&lt;strong&gt;` tag with a `class` attribute\nof `highlight`.",
+  "syntax": "string | highlight: string",
+  "name": "highlight"
+}

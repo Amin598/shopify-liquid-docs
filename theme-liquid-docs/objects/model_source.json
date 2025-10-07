@@ -1,0 +1,74 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "model",
+        "property": ""
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The format of the model source file.",
+      "name": "format"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The [MIME type](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types) of the model source file.",
+      "name": "mime_type"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The [CDN URL](/themes/best-practices/performance/platform#shopify-cdn) of the model source file.",
+      "name": "url"
+    }
+  ],
+  "summary": "A model source file.",
+  "name": "model_source",
+  "examples": [],
+  "json_data": {
+    "path": "/products/potion-bottle",
+    "handle": "product.featured_media.sources[0]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

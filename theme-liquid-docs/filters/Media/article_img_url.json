@@ -1,0 +1,50 @@
+{
+  "category": "media",
+  "deprecated": true,
+  "deprecation_reason": "The `article_img_url` filter has been replaced by [`image_url`](/docs/api/liquid/filters/image_url).",
+  "description": "",
+  "parameters": [
+    {
+      "description": "The desired image size.",
+      "name": "size",
+      "positional": true,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/blogs/potion-notions/how-to-tell-if-you-have-run-out-of-invisibility-potion",
+      "raw_liquid": "{{ article.image | article_img_url }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "size",
+      "description": "By default, the `article_img_url` filter returns the `small` version of the image (100 x 100 px). However, you can specify a [size](/docs/api/liquid/filters/img_url#img_url-size).\n",
+      "syntax": "image | article_img_url: string",
+      "path": "/blogs/potion-notions/how-to-tell-if-you-have-run-out-of-invisibility-potion",
+      "raw_liquid": "{{ article.image | article_img_url: 'large' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Returns the [CDN URL](/themes/best-practices/performance/platform#shopify-cdn) for an [article's image](/docs/api/liquid/objects/article#article-image).",
+  "syntax": "variable | article_img_url",
+  "name": "article_img_url"
+}

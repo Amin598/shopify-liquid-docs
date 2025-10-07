@@ -1,0 +1,58 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "group",
+        "property": "rules"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "A rule consists of a directive, which can be either `Allow` or `Disallow`, and a value of the associated URL path.\n\nFor example:\n\n```\nDisallow: /policies/\n```\n\nYou can output a rule directly, instead of referencing each of its properties.\n\n&gt; Tip:\n&gt; You can [customize the `robots.txt` file](/themes/seo/robots-txt) with the [`robots.txt.liquid` template](/themes/architecture/templates/robots-txt-liquid).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The directive of the rule.",
+      "name": "directive"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The value of the rule.",
+      "name": "value"
+    }
+  ],
+  "summary": "A rule for the `robots.txt` file, which tells crawlers which pages can, or can't, be accessed.",
+  "name": "rule",
+  "examples": [],
+  "json_data": {
+    "path": "/robots.txt",
+    "handle": "robots.default_groups[0].rules[27]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

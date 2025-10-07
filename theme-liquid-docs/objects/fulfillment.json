@@ -1,0 +1,138 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "line_item",
+        "property": "fulfillment"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "&gt; Tip:\n&gt; Use the [`date` filter](/docs/api/liquid/filters/date) to format the timestamp.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "A timestamp for when the fulfillment was created.",
+      "name": "created_at"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The number of items in the fulfillment.",
+      "name": "item_count"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "line_item"
+        }
+      ],
+      "summary": "The line items in the fulfillment.",
+      "name": "fulfillment_line_items"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the fulfillment service.",
+      "name": "tracking_company"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "string"
+        }
+      ],
+      "summary": "An array of the fulfillment's tracking numbers.",
+      "name": "tracking_numbers"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If there's no tracking number, then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The fulfillment's tracking number.",
+      "name": "tracking_number"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If there's no tracking number, then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The URL for the fulfillment's tracking number.",
+      "name": "tracking_url"
+    }
+  ],
+  "summary": "An order [fulfillment](https://help.shopify.com/manual/orders/fulfillment), which includes information like the line items\nbeing fulfilled and shipment tracking.",
+  "name": "fulfillment",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "customer.orders[4].line_items[0].fulfillment",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

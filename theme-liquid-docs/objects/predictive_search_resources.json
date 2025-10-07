@@ -1,0 +1,90 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "predictive_search",
+        "property": "resources"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "You can check whether any resources of a specific type were returned using the [`size` filter](/docs/api/liquid/filters/size).\n\n```liquid\n{% if predictive_search.resources.articles.size &gt; 0 %}\n  {% for article in predictive_search.resources.articles %}\n    {{ article.title }}\n  {% endfor %}\n{% endif %}\n```",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "article"
+        }
+      ],
+      "summary": "The articles associated with the query.",
+      "name": "articles"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "collection"
+        }
+      ],
+      "summary": "The collections associated with the query.",
+      "name": "collections"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "page"
+        }
+      ],
+      "summary": "The pages associated with the query.",
+      "name": "pages"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "product"
+        }
+      ],
+      "summary": "The products associated with the query.",
+      "name": "products"
+    }
+  ],
+  "summary": "Contains arrays of objects for each resource type that can be returned by a [predictive search query](/api/ajax/reference/predictive-search#get-locale-search-suggest).",
+  "name": "predictive_search_resources",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": "{\"articles\":[],\"collections\":[],\"pages\":[],\"products\":[]}"
+  },
+  "return_type": []
+}

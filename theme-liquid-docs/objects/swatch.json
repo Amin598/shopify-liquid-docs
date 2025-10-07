@@ -1,0 +1,62 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "product_option_value",
+        "property": "swatch"
+      },
+      {
+        "object": "filter_value",
+        "property": "swatch"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "color",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The swatch color.",
+      "name": "color"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "image",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The swatch image.",
+      "name": "image"
+    }
+  ],
+  "summary": "Color and image for visual representation.\nAvailable for [product option values](/docs/api/liquid/objects/product_option_value) and [filter values](/docs/api/liquid/objects/filter_value).",
+  "name": "swatch",
+  "examples": [],
+  "json_data": {
+    "path": "/products/mana-potion",
+    "handle": "product.options_with_values[0].values[0].swatch",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

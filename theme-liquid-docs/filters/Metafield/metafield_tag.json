@@ -1,0 +1,129 @@
+{
+  "category": "metafield",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Note:\n&gt; The `metafield_tag` filter doesn't currently support list metafields other than `list.single_line_text_field` and `list.metaobject_reference`.",
+  "parameters": [
+    {
+      "description": "Specifies which field should be used. Only applicable to `list.metaobject_reference` and `metaobject_reference` types.",
+      "name": "field",
+      "positional": false,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "description": "The desired list format. Accepts `unordered` or `ordered`. Default: `unordered`.",
+      "name": "list_format",
+      "positional": false,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "Basic types",
+      "description": "Most metafield types return a simple HTML element:\n\n| Type | Element | Attributes |\n| --- | --- | --- |\n| `boolean` | `&lt;span&gt;` | `class=\"metafield-boolean\"` |\n| `collection_reference` | `&lt;a&gt;` | `class=\"metafield-collection_reference\"` |\n| `color` | `&lt;span&gt;` | `class=\"metafield-color\"` |\n| `date` | `&lt;time&gt;` | `datetime=\"&lt;the metafield value&gt;\"`&lt;br&gt;&lt;br&gt;`class=\"metafield-date\"`&lt;br&gt;&lt;br&gt;Value is localized to the customer |\n| `date_time` | `&lt;time&gt;` | `datetime=\"&lt;the metafield value&gt;\"`&lt;br&gt;&lt;br&gt;`class=\"metafield-date\"`&lt;br&gt;&lt;br&gt;Value is localized to the customer |\n| `json` | `&lt;script&gt;` | `type=\"application/json\"`&lt;br&gt;&lt;br&gt;`class=\"metafield-json\"` |\n| `money` | `&lt;span&gt;` | `class=\"metafield-money\"`&lt;br&gt;&lt;br&gt;Value is formatted using the store's [HTML with currency setting](https://help.shopify.com/manual/payments/currency-formatting) |\n| `multi_line_text_field` | `&lt;span&gt;` | `class=\"metafield-multi_line_text_field\"` |\n| `number_decimal` | `&lt;span&gt;` | `class=\"metafield-number_decimal\"` |\n| `number_integer` | `&lt;span&gt;` | `class=\"metafield-number_integer\"` |\n| `page_reference` | `&lt;a&gt;` | `class=\"metafield-page_reference\"` |\n| `product_reference` | `&lt;a&gt;` | `class=\"metafield-page_reference\"` |\n| `rating` | `&lt;span&gt;` | `class=\"metafield-rating\"` | |\n| `single_line_text_field` | `&lt;span&gt;` | `class=\"metafield-single_line_text_field\"` |\n| `url` | `&lt;a&gt;` | `class=\"metafield-url\"` |\n| `variant_reference` | `&lt;a&gt;` | `class=\"metafield-variant_reference\"` |\n| `rich_text_field` | `&lt;div&gt;` | `class=\"metafield-rich_text_field\"` |\n",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "&lt;!-- boolean --&gt;\n{{ product.metafields.information.seasonal | metafield_tag }}\n\n&lt;!-- collection_reference --&gt;\n{{ product.metafields.information.related_collection | metafield_tag }}\n\n&lt;!-- color --&gt;\n{{ product.metafields.details.potion_color | metafield_tag }}\n\n&lt;!-- date --&gt;\n{{ product.metafields.information.expiry | metafield_tag }}\n\n&lt;!-- date_time --&gt;\n{{ product.metafields.information.brew_date | metafield_tag }}\n\n&lt;!-- json --&gt;\n{{ product.metafields.information.burn_temperature | metafield_tag }}\n\n&lt;!-- money --&gt;\n{{ product.metafields.details.price_per_ml | metafield_tag }}\n\n&lt;!-- multi_line_text_field --&gt;\n{{ product.metafields.information.shipping | metafield_tag }}\n\n&lt;!-- number_decimal --&gt;\n{{ product.metafields.information.salinity | metafield_tag }}\n\n&lt;!-- number_integer --&gt;\n{{ product.metafields.information.doses_per_day | metafield_tag }}\n\n&lt;!-- page_reference --&gt;\n{{ product.metafields.information.dosage | metafield_tag }}\n\n&lt;!-- product_reference --&gt;\n{{ product.metafields.information.related_product | metafield_tag }}\n\n&lt;!-- rating --&gt;\n{{ product.metafields.details.rating | metafield_tag }}\n\n&lt;!-- single_line_text_field --&gt;\n{{ product.metafields.information.directions | metafield_tag }}\n\n&lt;!-- url --&gt;\n{{ product.metafields.information.health | metafield_tag }}\n\n&lt;!-- variant_reference --&gt;\n{{ product.metafields.information.best_seller | metafield_tag }}\n\n&lt;!-- rich_text_field --&gt;\n{{ product.metafields.information.rich_description | metafield_tag }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "Complex types",
+      "description": "\nThe following metafield types return nested elements, or different elements depending on the metafield contents:\n\n- [`dimension`](/docs/api/liquid/filters/metafield_tag#metafield_tag-dimension)\n- [`file_reference`](/docs/api/liquid/filters/metafield_tag#metafield_tag-file_reference)\n- [`list.metaobject_reference`](/docs/api/liquid/filters/metafield_tag#metafield_tag-list.metaobject_reference)\n- [`list.single_line_text_field`](/docs/api/liquid/filters/metafield_tag#metafield_tag-list.single_line_text_field)\n- [`metaobject_reference`](/docs/api/liquid/filters/metafield_tag#metafield_tag-metaobject_reference)\n- [`volume`](/docs/api/liquid/filters/metafield_tag#metafield_tag-volume)\n- [`weight`](/docs/api/liquid/filters/metafield_tag#metafield_tag-weight)\n",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "dimension",
+      "description": "Outputs a `&lt;span&gt;` element with the following attribute:\n\n| Attribute | Value |\n| --- | --- |\n| `class` | `metafield-dimension` |\n\nThe `&lt;span&gt;` element contains the following child elements:\n\n| Child element | HTML element | Attributes |\n| --- | --- | --- |\n| The dimension value.&lt;br&gt;&lt;br&gt;If it's a decimal with more than two places, then it'll be formatted to have a precision of two with trailing zeros removed. | `&lt;span&gt;` | `class=\"metafield-dimension_value\"` |\n| The dimension unit. | `&lt;span&gt;` | `class=\"metafield-dimension_unit\"` |\n",
+      "syntax": "",
+      "path": "/products/komodo-dragon-scale",
+      "raw_liquid": "{{ product.metafields.details.scale_width | metafield_tag }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "file_reference",
+      "description": "The output varies depending on the type of file. There are the following categories of file type:\n\n| File type | Description |\n| --- | --- |\n| Image | Images in the format of `jpg`, `png`, `gif`, `heic`, and `webp`. |\n| Video | Videos in the format of `mov`, and `mp4`. |\n| Other | Any other file type. |\n\n##### Image\n\nOutputs an `&lt;img&gt;` element with the following attributes:\n\n| Attribute | Value |\n| --- | --- |\n| `src` | The image's URL. |\n| `alt` | The image's alt text. |\n| `class` | `metafield-file_reference` |\n\n##### Video\n\nOutputs a `&lt;video&gt;` element with the following attributes:\n\n| Attribute | Value |\n| --- | --- |\n| `src` | The video's URL. |\n| `poster` | The video's preview image (poster) URL. |\n| `playsinline` | N/A - Indicates the video will be played \"inline\" within the element's playback area. |\n| `preload` | `metadata` - Only metadata is pre-fetched before the video is played. |\n\nThe `&lt;video&gt;` element contains the following child elements:\n\n| Child element | HTML element | Attributes |\n| --- | --- | --- |\n| The video's multimedia playlist source, for [HTTP live streaming (HLS)](https://developer.apple.com/streaming/) | `&lt;source&gt;` | `src=\"&lt;the video's m3u8 source URL&gt;\"`&lt;br&gt;&lt;br&gt;`type=\"application/x-mpegURL\"` |\n| The video's original source | `&lt;source&gt;` | `src=\"&lt;the video's source URL&gt;\"`&lt;br&gt;&lt;br&gt;`type=\"&lt;the video's original source MIME type&gt;\"` |\n| The video's preview (poster) image | `&lt;img&gt;` | `src=\"&lt;the video's preview image URL&gt;\"` |\n\n##### Other\n\nOutputs an `&lt;a&gt;` element with a link to the file and the following attribute:\n\n| Attribute | Value |\n| --- | --- |\n| `class` | `metafield-file_reference` |\n\nThe `&lt;a&gt;` element contains an `&lt;img&gt;` element for the file's [preview image](/docs/api/liquid/objects/generic_file#generic_file-preview_image) with the following attributes:\n\n| Attribute | Value |\n| --- | --- |\n| `src` | The file's preview image URL. |\n| `loading` | `lazy` - The image isn't loaded until it's almost in view. |\n",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "&lt;!-- Image --&gt;\n{{ product.metafields.information.promo_image | metafield_tag }}\n\n&lt;!-- Video --&gt;\n{{ product.metafields.information.promo_video | metafield_tag }}\n\n&lt;!-- Other --&gt;\n{{ product.metafields.information.disclaimers | metafield_tag }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "list.metaobject_reference",
+      "description": "Outputs a `&lt;ul&gt;` element by default with the following attribute:\n\n| Attribute | Value |\n| --- | --- |\n| `class` | `metafield-single_line_text_field-array` |\n\nThe `&lt;ul&gt;` element contains an `&lt;li&gt;` element for each metaobject in the list with a `class` of `metafield-single_line_text_field`. The required `field` parameter specifies which field should be rendered for each metaobject. The `field` parameter can reference only metafields of type `single_line_text_field`.\n\nTo output an `&lt;ol&gt;` element, pass the `list_format` parameter with a value of `ordered`.\n",
+      "syntax": "metafield | metafield_tag: field: string",
+      "path": "/products/health-potion",
+      "raw_liquid": "&lt;!-- &lt;ul&gt; element --&gt;\n{{ product.metafields.information.ingredients | metafield_tag: field: 'name' }}\n\n&lt;!-- &lt;ol&gt; element --&gt;\n{{ product.metafields.information.ingredients | metafield_tag: field: 'name', list_format: 'ordered' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "list.single_line_text_field",
+      "description": "Outputs a `&lt;ul&gt;` element by default with the following attribute:\n\n| Attribute | Value |\n| --- | --- |\n| `class` | `metafield-single_line_text_field-array` |\n\nThe `&lt;ul&gt;` element contains an `&lt;li&gt;` element for each item in the list with a `class` of `metafield-single_line_text_field`.\n\nTo output an `&lt;ol&gt;` element, pass the `list_format` parameter with a value of `ordered`.\n",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "&lt;!-- &lt;ul&gt; element --&gt;\n{{ product.metafields.information.pickup_locations | metafield_tag }}\n\n&lt;!-- &lt;ol&gt; element --&gt;\n{{ product.metafields.information.pickup_locations | metafield_tag: list_format: 'ordered' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "metaobject_reference",
+      "description": "Outputs an HTML element for the metaobject field specified by the required `field` parameter. The `field` parameter can reference only metafields of type `single_line_text_field`.\n",
+      "syntax": "metafield | metafield_tag: field: string",
+      "path": "/products/health-potion",
+      "raw_liquid": "{{ product.metafields.information.primary_ingredient | metafield_tag: field: 'name' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "volume",
+      "description": "Outputs a `&lt;span&gt;` element with the following attribute:\n\n| Attribute | Value |\n| --- | --- |\n| `class` | `metafield-volume` |\n\nThe `&lt;span&gt;` element contains the following child elements:\n\n| Child element | HTML element | Attributes |\n| --- | --- | --- |\n| The volume value.&lt;br&gt;&lt;br&gt;If it's a decimal with more than two places, then it'll be formatted to have a precision of two with trailing zeros removed. | `&lt;span&gt;` | `class=\"metafield-volume_value\"` |\n| The volume unit. | `&lt;span&gt;` | `class=\"metafield-volume_unit\"` |\n",
+      "syntax": "",
+      "path": "/products/dandelion-milk",
+      "raw_liquid": "{{ product.metafields.details.milk_container_volume | metafield_tag }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "weight",
+      "description": "Outputs a `&lt;span&gt;` element with the following attribute:\n\n| Attribute | Value |\n| --- | --- |\n| `class` | `metafield-weight` |\n\nThe `&lt;span&gt;` element contains the following child elements:\n\n| Child element | HTML element | Attributes |\n| --- | --- | --- |\n| The weight value.&lt;br&gt;&lt;br&gt;If it's a decimal with more than two places, then it'll be formatted to have a precision of two with trailing zeros removed. | `&lt;span&gt;` | `class=\"metafield-weight_value\"` |\n| The weight unit. | `&lt;span&gt;` | `class=\"metafield-weight_unit\"` |\n",
+      "syntax": "",
+      "path": "/products/dried-chamomile",
+      "raw_liquid": "{{ product.metafields.details.chamomile_base_weight | metafield_tag }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    }
+  ],
+  "summary": "Generates an HTML element to host the data from a [`metafield` object](https://shopify.dev/docs/api/liquid/objects/metafield).\nThe type of element that's generated differs depending on the type of metafield.",
+  "syntax": "metafield | metafield_tag",
+  "name": "metafield_tag"
+}

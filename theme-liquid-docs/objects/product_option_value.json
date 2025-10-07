@@ -1,0 +1,142 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "product_option",
+        "property": "values"
+      },
+      {
+        "object": "variant",
+        "property": "options"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The ID of the product option value.",
+      "name": "id"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the product option value.",
+      "name": "name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "swatch",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns a [swatch](/docs/api/liquid/objects/swatch) drop for the product option value. If there is no saved `color` or `image` content for the swatch, then the return value is `nil`.",
+      "name": "swatch"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Whether or not the option value is selected.",
+      "name": "selected"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "In the context of the selected values for previous options, indicates whether the current option value has any purchaseable combinations in any subsequent options, or whether the current option value is purchaseable if there are no subsequent options.\nFor example, if a product comes in Color/Size/Material and Red/Small/Cotton is selected, `available` will indicate:\n- Color: Whether any variants for the Color option value are available for purchase.\n- Size: Whether any variants for Color:Red and the Size option value are available for purchase.\n- Material: Whether any variants for Color:Red, Size:Small, and the Material option value are available for purchase.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Whether or not the option value is available.",
+      "name": "available"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If this option value is selected (`selected == true`), this returns the `selected_or_first_available_variant`.\n\nIf this option value is not selected (`selected == false`), this returns the variant that is associated with the current\noption value and the other currently selected option values.\n\nUsing optionValue.variant is the recommended way to render product option values availability.\nFor more information, refer to [rendering option value availability.](https://shopify.dev/docs/storefronts/themes/product-merchandising/variants/support-high-variant-products#option-value-availability)",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "variant",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The variant associated with this option value combined with the other currently selected option values, if one exists.",
+      "name": "variant"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "```liquid\n/products/gorgeous-wooden-computer\n```",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns a URL if the option value may be associated with another product, nil otherwise.",
+      "name": "product_url"
+    }
+  ],
+  "summary": "A product option value, such as \"red\" for the option \"color\".",
+  "name": "product_option_value",
+  "examples": [],
+  "json_data": {
+    "path": "/products/mana-potion",
+    "handle": "product.options_with_values[0].values[0]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

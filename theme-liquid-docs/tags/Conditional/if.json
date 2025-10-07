@@ -1,0 +1,42 @@
+{
+  "category": "conditional",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "summary": "Renders an expression if a specific condition is `true`.",
+  "name": "if",
+  "syntax": "{% if condition %}\n  expression\n{% endif %}",
+  "syntax_keywords": [
+    {
+      "keyword": "condition",
+      "description": "The condition to evaluate."
+    },
+    {
+      "keyword": "expression",
+      "description": "The expression to render if the condition is met."
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/glacier-ice",
+      "raw_liquid": "{% if product.compare_at_price &gt; product.price %}\n  This product is on sale!\n{% endif %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "elsif",
+      "description": "You can use the `elsif` tag to check for multiple conditions.",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "{% if product.type == 'Love' %}\n  This is a love potion!\n{% elsif product.type == 'Health' %}\n  This is a health potion!\n{% endif %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ]
+}

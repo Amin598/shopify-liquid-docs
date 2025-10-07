@@ -1,0 +1,28 @@
+{
+  "category": "syntax",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "summary": "Outputs any Liquid code as text instead of rendering it.",
+  "name": "raw",
+  "syntax": "{% raw %}\n  expression\n{% endraw %}",
+  "syntax_keywords": [
+    {
+      "keyword": "expression",
+      "description": "The expression to be output without being rendered."
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{% raw %}\n{{ 2 | plus: 2 }} equals 4.\n{% endraw %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ]
+}

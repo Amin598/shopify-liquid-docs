@@ -1,0 +1,38 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [],
+  "summary": "All of the articles across the blogs in the store.",
+  "name": "articles",
+  "examples": [
+    {
+      "name": "",
+      "description": "You can use `articles` to access an article by its [handle](/docs/api/liquid/basics#handles).\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{% assign article = articles['potion-notions/new-potions-for-spring'] %}\n{{ article.title | link_to: article.url }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "array",
+      "name": "",
+      "description": "",
+      "array_value": "article"
+    }
+  ]
+}

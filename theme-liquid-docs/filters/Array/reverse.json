@@ -1,0 +1,40 @@
+{
+  "category": "array",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "array",
+      "name": "",
+      "description": "",
+      "array_value": "untyped"
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/collections/sale-potions",
+      "raw_liquid": "Original order:\n{{ collection.products | map: 'title' | join: ', ' }}\n\nReverse order:\n{{ collection.products | reverse | map: 'title' | join: ', ' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "Reversing strings",
+      "description": "You can't use the `reverse` filter on strings directly. However, you can use the [`split` filter](/docs/api/liquid/filters/split) to create an array of characters in the string, reverse that array, and then use the [`join` filter](/docs/api/liquid/filters/join) to combine them again.\n",
+      "syntax": "",
+      "path": "/collections/sale-potions",
+      "raw_liquid": "{{ collection.title | split: '' | reverse | join: '' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Reverses the order of the items in an array.",
+  "syntax": "array | reverse",
+  "name": "reverse"
+}

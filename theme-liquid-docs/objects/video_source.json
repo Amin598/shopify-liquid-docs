@@ -1,0 +1,118 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "video",
+        "property": "sources"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The width of the video source file.",
+      "name": "width"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "&gt; Note:\n&gt; When mp4 videos are uploaded, Shopify generates an m3u8 file as an additional video source. An m3u8 file enables video\n&gt; players to leverage HTTP live streaming (HLS), resulting in an optimized video experience based on the user's internet\n&gt; connection.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "mov",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "mp4",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "m3u8",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The format of the video source file.",
+      "name": "format"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The height of the video source file.",
+      "name": "height"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The [MIME type](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types) of the video source file.",
+      "name": "mime_type"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The [CDN URL](/themes/best-practices/performance/platform#shopify-cdn) of the video source file.",
+      "name": "url"
+    }
+  ],
+  "summary": "Information about the source files for a video.",
+  "name": "video_source",
+  "examples": [],
+  "json_data": {
+    "path": "/products/potion-beats",
+    "handle": "product.media[1].sources[1]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

@@ -1,0 +1,30 @@
+{
+  "category": "color",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "Because colors are converted to `hex6` format, if a color with an alpha component is provided, then the alpha component\nis excluded from the output.",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ 'rgb(234, 90, 185)' | color_to_hex }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Converts a CSS color string to hexadecimal format (`hex6`).",
+  "syntax": "string | color_to_hex",
+  "name": "color_to_hex"
+}

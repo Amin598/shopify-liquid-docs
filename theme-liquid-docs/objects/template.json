@@ -1,0 +1,177 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "404",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "article",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "blog",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "cart",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "collection",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "list-collections",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/account",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/activate_account",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/addresses",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/login",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/order",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/register",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/reset_password",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "gift_card",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "index",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "page",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "password",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "product",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "search",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the template's [type](/docs/themes/architecture/templates#template-types).",
+      "name": "name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "Returns `nil` if the default template is being used.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The custom name of an [alternate template](/themes/architecture/templates#alternate-templates).",
+      "name": "suffix"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "Returns `nil` if the template's parent directory is `/templates`.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the template's parent directory.",
+      "name": "directory"
+    }
+  ],
+  "summary": "Information about the current [template](/docs/themes/architecture/templates).",
+  "name": "template",
+  "examples": [],
+  "json_data": {
+    "path": "/products/health-potion",
+    "handle": "template",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

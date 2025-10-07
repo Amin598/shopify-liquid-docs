@@ -1,0 +1,248 @@
+{
+  "access": {
+    "global": false,
+    "parents": [],
+    "template": [
+      "blog",
+      "article"
+    ]
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The ID of the blog.",
+      "name": "id"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The title of the blog.",
+      "name": "title"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The [handle](/docs/api/liquid/basics#handles) of the blog.",
+      "name": "handle"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "&gt; Tip:\n&gt; Use the [paginate](/docs/api/liquid/tags/paginate) tag to choose how many articles to show per page, up to a limit of 50.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "article"
+        }
+      ],
+      "summary": "The articles in the blog.",
+      "name": "articles"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The total number of articles in the blog. This total doesn't include hidden articles.",
+      "name": "articles_count"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "&gt; Tip:\n&gt; To learn about how to create metafields, refer to [Create and manage metafields](/apps/metafields/manage) or visit\n&gt; the [Shopify Help Center](https://help.shopify.com/manual/metafields).",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "metafield"
+        }
+      ],
+      "summary": "The [metafields](/docs/api/liquid/objects/metafield) applied to the blog.",
+      "name": "metafields"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The relative URL of the blog.",
+      "name": "url"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The name doesn't include the `blog.` prefix, or the file extension (`.json` or `.liquid`).\n\n If a custom template isn't assigned to the blog, then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the [custom template](/themes/architecture/templates#alternate-templates) assigned to the blog.",
+      "name": "template_suffix"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "This includes tags of articles that aren't in the current pagination view.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "string"
+        }
+      ],
+      "summary": "All of the tags on the articles in the blog.",
+      "name": "all_tags"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "string"
+        }
+      ],
+      "summary": "A list of all of the tags on all of the articles in the blog.\n\nUnlike [`blog.all_tags`](/docs/api/liquid/objects/blog#blog-all_tags), this property only returns tags of articles that are in the\nfiltered view.",
+      "name": "tags"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if comments are enabled for the blog. Returns `false` if not.",
+      "name": "comments_enabled?"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if the blog is set to\n[moderate comments](https://help.shopify.com/manual/online-store/blogs/managing-comments). Returns `false` if not.",
+      "name": "moderated?"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "Returns `nil` if there is no next article.\n\nThis property can be used on the [article page](/themes/architecture/templates/article) to output `next` links.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "article",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The next (older) article in the blog.",
+      "name": "next_article"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "Returns `nil` if there is no previous article.\n\nThis property can be used on the [article page](/themes/architecture/templates/article) to output `previous` links.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "article",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The previous (newer) article in the blog.",
+      "name": "previous_article"
+    }
+  ],
+  "summary": "Information about a specific [blog](https://help.shopify.com/manual/online-store/blogs/adding-a-blog) in the store.",
+  "name": "blog",
+  "examples": [],
+  "json_data": {
+    "path": "/blogs/potion-notions/new-potions-for-spring",
+    "handle": "blog",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

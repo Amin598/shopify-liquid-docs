@@ -1,0 +1,59 @@
+{
+  "category": "html",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [
+    {
+      "description": "The type of media that the resource applies to.",
+      "name": "media",
+      "positional": true,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "description": "Whether the resource should be preloaded.",
+      "name": "preload",
+      "positional": false,
+      "required": false,
+      "types": [
+        "boolean"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ 'base.css' | asset_url | stylesheet_tag }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "preload",
+      "description": "Specify whether the stylesheet should be preloaded.\n\nWhen `preload` is set to `true`, a resource hint is sent as a [Link header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Link) with a `rel` value of\n[`preload`](https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types/preload).\n\n```liquid\nLink: &lt;STYLESHEET_URL&gt;; rel=preload; as=style\n```\n\nThis option doesn't affect the HTML link tag directly.\n\nYou should use the `preload` parameter sparingly. For example, consider preloading only render-blocking stylesheets that\nare needed for initial functionality of the page, such as above-the-fold content. To learn more about resource hints in\nShopify themes, refer to [Performance best practices for Shopify themes](/themes/best-practices/performance#preload-key-resources-defer-or-avoid-loading-others).\n",
+      "syntax": "stylesheet_url | stylesheet_tag: preload: boolean",
+      "path": "",
+      "raw_liquid": "",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Generates an HTML `&lt;link&gt;` tag for a given resource URL. The tag has the following parameters:\n\n| Attribute | Value |\n| --- | --- |\n| `rel` | `stylesheet` |\n| `type` | `text/css` |\n| `media` | `all` |",
+  "syntax": "string | stylesheet_tag",
+  "name": "stylesheet_tag"
+}

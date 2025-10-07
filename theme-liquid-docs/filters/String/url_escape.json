@@ -1,0 +1,30 @@
+{
+  "category": "string",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ '&lt;p&gt;Health &amp; Love potions&lt;/p&gt;' | url_escape }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Escapes any URL-unsafe characters in a string.",
+  "syntax": "string | url_escape",
+  "name": "url_escape"
+}

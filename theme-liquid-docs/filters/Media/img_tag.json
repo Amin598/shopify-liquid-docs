@@ -1,0 +1,68 @@
+{
+  "category": "media",
+  "deprecated": true,
+  "deprecation_reason": "The `img_tag` filter has been replaced by [`image_tag`](/docs/api/liquid/filters/image_tag).",
+  "description": "You can also use the `img_tag` filter on the following objects:\n\n- [`article`](/docs/api/liquid/objects/article)\n- [`collection`](/docs/api/liquid/objects/collection)\n- [`image`](/docs/api/liquid/objects/image)\n- [`line_item`](/docs/api/liquid/objects/line_item)\n- [`product`](/docs/api/liquid/objects/product)\n- [`variant`](/docs/api/liquid/objects/variant)",
+  "parameters": [
+    {
+      "description": "The image's alt text.",
+      "name": "alt",
+      "positional": true,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "description": "The desired `class` attribute.",
+      "name": "class",
+      "positional": true,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "description": "The desired image size.",
+      "name": "size",
+      "positional": true,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "{{ product | img_tag }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "Optional parameters",
+      "description": "The `img_tag` filter accepts 3 unnamed parameters, separated by commas, to specify the `alt` and `class` attributes, and the\n[size](/docs/api/liquid/filters/img_url#img_url-size) of the image. Because the parameters are read in that order, you must include a value for each parameter before the last\nparameter you want to specify. If you don't want to include a parameter that precedes one that you do want to include, then\nyou can set the value to an empty string.\n\n&gt; Note:\n&gt; The `size` attribute of the `img_tag` filter can't be used in conjunction with the [`img_url` filter](/docs/api/liquid/filters/img_url).\n&gt; If both are used, then the `img_url` filter will override the `size` parameter of the `img_tag` filter.\n",
+      "syntax": "variable | img_tag: string, string, string",
+      "path": "/products/health-potion",
+      "raw_liquid": "{{ product | img_tag: 'image alt text', '', '450x450' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Generates an HTML `&lt;img&gt;` tag for a given image URL.",
+  "syntax": "string | img_tag",
+  "name": "img_tag"
+}

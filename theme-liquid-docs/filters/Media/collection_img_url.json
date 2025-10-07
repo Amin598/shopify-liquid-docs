@@ -1,0 +1,50 @@
+{
+  "category": "media",
+  "deprecated": true,
+  "deprecation_reason": "The `collection_img_url` filter has been replaced by [`image_url`](/docs/api/liquid/filters/image_url).",
+  "description": "",
+  "parameters": [
+    {
+      "description": "The desired image size.",
+      "name": "size",
+      "positional": true,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/collections/sale-potions",
+      "raw_liquid": "{{ collection.image | collection_img_url }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "The size parameter",
+      "description": "By default, the `collection_img_url` filter returns the `small` version of the image (100 x 100 px). However, you can specify a [size](/docs/api/liquid/filters/img_url#img_url-size).\n",
+      "syntax": "image | collection_img_url: string",
+      "path": "/collections/sale-potions",
+      "raw_liquid": "{{ collection.image | collection_img_url: 'large' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Returns the [CDN URL](/themes/best-practices/performance/platform#shopify-cdn) for a [collection's image](/docs/api/liquid/objects/collection#collection-image).",
+  "syntax": "variable | collection_img_url",
+  "name": "collection_img_url"
+}

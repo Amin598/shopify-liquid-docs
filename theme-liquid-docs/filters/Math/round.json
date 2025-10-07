@@ -1,0 +1,40 @@
+{
+  "category": "math",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "number",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ 2.7 | round }}\n{{ 1.3 | round }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "Round to a specific number of decimal places",
+      "description": "You can specify a number of decimal places to round to. If you don't specify a number, then the `round` filter rounds to the nearest integer.\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ 3.14159 | round: 2 }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Rounds a number to the nearest integer.",
+  "syntax": "number | round",
+  "name": "round"
+}

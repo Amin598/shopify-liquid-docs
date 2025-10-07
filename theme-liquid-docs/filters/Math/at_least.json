@@ -1,0 +1,30 @@
+{
+  "category": "math",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "number",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ 4 | at_least: 5 }}\n{{ 4 | at_least: 3 }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Limits a number to a minimum value.",
+  "syntax": "number | at_least",
+  "name": "at_least"
+}

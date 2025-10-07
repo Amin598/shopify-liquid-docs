@@ -1,0 +1,28 @@
+{
+  "category": "variable",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "Variables that are declared with `increment` are unique to the [layout](/themes/architecture/layouts), [template](/themes/architecture/templates),\nor [section](/themes/architecture/sections) file that they're created in. However, the variable is shared across\n[snippets](/themes/architecture/snippets) included in the file.\n\nSimilarly, variables that are created with `increment` are independent from those created with [`assign`](/docs/api/liquid/tags/assign)\nand [`capture`](/docs/api/liquid/tags/capture). However, `increment` and [`decrement`](/docs/api/liquid/tags/decrement) share\nvariables.",
+  "parameters": [],
+  "summary": "Creates a new variable, with a default value of 0, that's increased by 1 with each subsequent call.\n\n&gt; Caution:\n&gt; Predefined Liquid objects can be overridden by variables with the same name.\n&gt; To make sure that you can access all Liquid objects, make sure that your variable name doesn't match a predefined object's name.",
+  "name": "increment",
+  "syntax": "{% increment variable_name %}",
+  "syntax_keywords": [
+    {
+      "keyword": "variable_name",
+      "description": "The name of the variable being incremented."
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{% increment variable %}\n{% increment variable %}\n{% increment variable %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ]
+}

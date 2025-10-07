@@ -1,0 +1,32 @@
+{
+  "category": "conditional",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; Similar to the [`if` tag](/docs/api/liquid/tags/if), you can use `elsif` to add more conditions to an `unless` tag.",
+  "parameters": [],
+  "summary": "Renders an expression unless a specific condition is `true`.",
+  "name": "unless",
+  "syntax": "{% unless condition %}\n  expression\n{% endunless %}",
+  "syntax_keywords": [
+    {
+      "keyword": "condition",
+      "description": "The condition to evaluate."
+    },
+    {
+      "keyword": "expression",
+      "description": "The expression to render unless the condition is met."
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "{% unless product.has_only_default_variant %}\n  // Variant selection functionality\n{% endunless %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ]
+}

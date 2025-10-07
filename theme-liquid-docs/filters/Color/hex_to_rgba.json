@@ -1,0 +1,50 @@
+{
+  "category": "color",
+  "deprecated": true,
+  "deprecation_reason": "The `hex_to_rgba` filter has been replaced by [`color_to_rgb`](/docs/api/liquid/filters/color_to_rgb) and\n[`color_modify`](/docs/api/liquid/filters/color_modify).",
+  "description": "",
+  "parameters": [
+    {
+      "description": "The desired alpha value.",
+      "name": "alpha",
+      "positional": true,
+      "required": false,
+      "types": [
+        "number"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ '#EA5AB9' | hex_to_rgba }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "alpha",
+      "description": "The default `alpha` value is 1.0. However, you can specify a decimal value between 0.0 and 1.0.",
+      "syntax": "string | hex_to_rgba: number",
+      "path": "/",
+      "raw_liquid": "{{ '#EA5AB9' | hex_to_rgba: 0.5 }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Converts a CSS color string from  hexadecimal format to `RGBA` format. Shorthand hexadecimal formatting (`hex3`) is also accepted.",
+  "syntax": "string | hex_to_rgba",
+  "name": "hex_to_rgba"
+}

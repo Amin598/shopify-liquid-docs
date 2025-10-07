@@ -1,0 +1,30 @@
+{
+  "category": "tag",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; To learn more about filtering by tag, refer to [Filter articles by tag](/themes/architecture/templates/blog#filter-articles-by-tag)\n&gt; or [Filter collections by tag](/themes/navigation-search/filtering/tag-filtering).",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/collections/sale-potions",
+      "raw_liquid": "{% for tag in collection.all_tags %}\n  {{- tag | link_to_tag: tag }}\n{% endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Generates an HTML `&lt;a&gt;` tag with an `href` attribute linking to the current blog or collection, filtered to show\nonly articles or products that have a given tag.",
+  "syntax": "string | link_to_tag",
+  "name": "link_to_tag"
+}

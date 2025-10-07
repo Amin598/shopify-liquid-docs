@@ -1,0 +1,93 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "paginate",
+        "property": "parts"
+      },
+      {
+        "object": "paginate",
+        "property": "next"
+      },
+      {
+        "object": "paginate",
+        "property": "previous"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if the part is a link. Returns `false` if not.",
+      "name": "is_link"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The page number associated with the part.",
+      "name": "title"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "It consists of the current page URL path with the pagination parameter for the current part appended.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The URL of the part.",
+      "name": "url"
+    }
+  ],
+  "summary": "A part in the navigation for pagination.",
+  "name": "part",
+  "examples": [
+    {
+      "name": "Create pagination navigation with `part`",
+      "description": "You can create a pagination navigation by iterating over each `part` of a [`paginate` object](/docs/api/liquid/objects/paginate).\n",
+      "syntax": "",
+      "path": "/collections/all",
+      "raw_liquid": "{% paginate collection.products by 5 -%}\n  {% for part in paginate.parts -%}\n    {% if part.is_link -%}\n      {{ part.title | link_to: part.url}}\n    {%- else -%}\n      &lt;span&gt;{{ part.title }}&lt;/span&gt;\n    {% endif %}\n  {%- endfor %}\n{%- endpaginate %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": "{\"is_link\":true,\"title\":\"2\",\"url\":\"/collections/all?page=2\"}"
+  },
+  "return_type": []
+}

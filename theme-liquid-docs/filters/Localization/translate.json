@@ -1,0 +1,40 @@
+{
+  "category": "localization",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "The `translate` filter has an alias of `t`, which is more commonly used.\n\n&gt; Tip:\n&gt; To learn more about using the `t` filter, refer to [storefront locale file usage](/themes/architecture/locales/storefront-locale-files#usage)\n&gt; or [schema locale file usage](/themes/architecture/locales/schema-locale-files#usage).",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "",
+      "raw_liquid": "",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "Section locales vs. theme locales",
+      "description": "The `t` filter can also reference keys defined in the [`locales` object](/themes/architecture/sections/section-schema#locales) of section file's `schema` tag. Content that you put in the `schema` under the `locales` object is only accessible to that section. This is useful if you need to make a standalone section that you want to share between themes.\n\nContent that is global to a theme should be placed in the theme's `locales` directory. For example, you could include the expression \"See more\" in your `locales` directory to create a single translation. You could then use the translation in a blog post and on the product details page.\n\n&gt; Note:\n&gt; Translations in the section's `schema` tag that aren't part of the `locales` object are used for merchant-facing text shown in the theme editor. These translations don't use the `t` filter.\n",
+      "syntax": "",
+      "path": "",
+      "raw_liquid": "",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Returns a string of translated text for a given translation key from a [locale file](/themes/architecture/locales).",
+  "syntax": "string | t",
+  "name": "translate"
+}

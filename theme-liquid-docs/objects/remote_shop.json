@@ -1,0 +1,117 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "remote_product",
+        "property": "remote_details"
+      },
+      {
+        "object": "remote_details",
+        "property": "shop"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "Remote store information is only present via remote details, if the product comes from a remote source (i.e. a product from another store).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the remote store.",
+      "name": "name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "brand",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The [brand assets](https://help.shopify.com/manual/promoting-marketing/managing-brand-assets) for the remote store.",
+      "name": "brand"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "policy",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The shipping policy for the remote store.",
+      "name": "shipping_policy"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "policy",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The refund policy for the remote store.",
+      "name": "refund_policy"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The policies are set in the remote store's [Policies settings](https://www.shopify.com/admin/settings/legal).",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "policy"
+        }
+      ],
+      "summary": "The shipping and refund policies for the remote store.",
+      "name": "policies"
+    }
+  ],
+  "summary": "Information about a remote store.",
+  "name": "remote_shop",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "RemoteShopDrop",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ]
+}

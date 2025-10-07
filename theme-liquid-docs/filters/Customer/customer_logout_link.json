@@ -1,0 +1,30 @@
+{
+  "category": "customer",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ 'Log out' | customer_logout_link }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Generates an HTML link to log the customer out of their account and redirect to the homepage.",
+  "syntax": "string | customer_logout_link",
+  "name": "customer_logout_link"
+}

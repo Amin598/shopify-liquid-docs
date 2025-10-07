@@ -1,0 +1,74 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "robots",
+        "property": "default_groups"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; You can [customize the `robots.txt` file](/themes/seo/robots-txt) with the [`robots.txt.liquid` template](/themes/architecture/templates/robots-txt-liquid).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "user_agent",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The user agent for the group.",
+      "name": "user_agent"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "rule"
+        }
+      ],
+      "summary": "The rules in the group.",
+      "name": "rules"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If the group doesn't require a sitemap, then `blank` is returned.\n\nThe sitemap can be accessed at `/sitemap.xml`.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "sitemap",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The sitemap for the group.",
+      "name": "sitemap"
+    }
+  ],
+  "summary": "A group of rules for the `robots.txt` file.",
+  "name": "group",
+  "examples": [],
+  "json_data": {
+    "path": "/robots.txt",
+    "handle": "robots.default_groups[0]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

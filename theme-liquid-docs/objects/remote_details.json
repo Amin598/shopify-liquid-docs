@@ -1,0 +1,69 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "remote_product",
+        "property": ""
+      },
+      {
+        "object": "remote_product",
+        "property": "remote_details"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "Remote details can only be accessed on an object that comes from a remote source,\nsuch as a product from another store.",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Provides context on how the remote object was surfaced.\nCurrently the only supported value is \"seller\", but this may be expanded in the future.",
+      "name": "type"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "remote_shop",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Information about the store that the remote object came from.",
+      "name": "shop"
+    }
+  ],
+  "summary": "Information about the remote source from which the object came from.",
+  "name": "remote_details",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "RemoteDetailsDrop",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ]
+}

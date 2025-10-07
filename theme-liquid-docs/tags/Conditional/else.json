@@ -1,0 +1,28 @@
+{
+  "category": "conditional",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "You can use the `else` tag with the following tags:\n\n- [`case`](/docs/api/liquid/tags/case)\n- [`if`](/docs/api/liquid/tags/if)\n- [`unless`](/docs/api/liquid/tags/unless)",
+  "parameters": [],
+  "summary": "Allows you to specify a default expression to execute when no other condition is met.",
+  "name": "else",
+  "syntax": "{% else %}\n  expression",
+  "syntax_keywords": [
+    {
+      "keyword": "expression",
+      "description": "The expression to render if no other condition is met."
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "{% if product.available %}\n  This product is available!\n{% else %}\n  This product is sold out!\n{% endif %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ]
+}

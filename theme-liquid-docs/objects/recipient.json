@@ -1,0 +1,76 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "gift_card",
+        "property": "recipient"
+      }
+    ],
+    "template": [
+      "gift_card.liquid"
+    ]
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The nickname of the recipient.",
+      "name": "nickname"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The email of the recipient.",
+      "name": "email"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The full name of the recipient.",
+      "name": "name"
+    }
+  ],
+  "summary": "A recipient that is associated with a [gift card](https://help.shopify.com/manual/products/gift-card-products).",
+  "name": "recipient",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": "{\"email\":\"cornelius.potionmaker@gmail.com\",\"name\":\"Cornelius Potionmaker\",\"nickname\":\"Cornelius\"}"
+  },
+  "return_type": []
+}

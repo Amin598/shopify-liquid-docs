@@ -1,0 +1,295 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "app",
+        "property": "metafields"
+      },
+      {
+        "object": "article",
+        "property": "metafields"
+      },
+      {
+        "object": "blog",
+        "property": "metafields"
+      },
+      {
+        "object": "collection",
+        "property": "metafields"
+      },
+      {
+        "object": "customer",
+        "property": "metafields"
+      },
+      {
+        "object": "location",
+        "property": "metafields"
+      },
+      {
+        "object": "order",
+        "property": "metafields"
+      },
+      {
+        "object": "page",
+        "property": "metafields"
+      },
+      {
+        "object": "product",
+        "property": "metafields"
+      },
+      {
+        "object": "shop",
+        "property": "metafields"
+      },
+      {
+        "object": "variant",
+        "property": "metafields"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "To learn about how to access a metafield on a specific object, refer to [Access metafields](/docs/api/liquid/objects/metafield#metafield-access-metafields).\n\nMetafields support [multiple data types](/apps/metafields/types), which determine the kind of information that's stored\nin the metafield. You can also output the metafield content in a type-specific format using\n[metafield filters](/docs/api/liquid/filters/metafield-filters).\n\n&gt; Note:\n&gt; You can't create metafields in Liquid. Metafields can be created in only the following ways:\n&gt;\n&gt; - [In the Shopify admin](https://help.shopify.com/manual/metafields)\n&gt; - [Through an app](https://shopify.dev/apps/metafields)\n\n&gt; Note:\n&gt; Metafields of type `integer`, `json_string`, and `string` are older implementations that don't have the properties\n  noted on this page, and aren't compatible with metafield filters. To learn more, refer to [Deprecated metafields](/docs/api/liquid/objects/metafield#metafield-deprecated-metafields).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The following table outlines the value format for each metafield type:\n\n&lt;table&gt;\n  &lt;thead&gt;\n    &lt;tr&gt;\n      &lt;th&gt;Type&lt;/th&gt;\n      &lt;th&gt;Returned format&lt;/th&gt;\n    &lt;/tr&gt;\n  &lt;/thead&gt;\n  &lt;tbody&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;single_line_text_field&lt;/code&gt;&lt;br&gt;&lt;br&gt;\n        &lt;code&gt;multi_line_text_field&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;&lt;a href=\"/docs/api/liquid/basics#string\"&gt;A string&lt;/a&gt;&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;rich_text_field&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;A field that supports headings, lists, links, bold, and italics&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;product_reference&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;&lt;a href=\"/docs/api/liquid/objects/product\"&gt;A product object&lt;/a&gt;&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;collection_reference&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;&lt;a href=\"/docs/api/liquid/objects/collection\"&gt;A collection object&lt;/a&gt;&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;variant_reference&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;&lt;a href=\"/docs/api/liquid/objects/variant\"&gt;A variant object&lt;/a&gt;&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n       &lt;code&gt;page_reference&lt;/code&gt;\n     &lt;/td&gt;\n     &lt;td&gt;&lt;a href=\"/docs/api/liquid/objects/page\"&gt;A page object&lt;/a&gt;&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;file_reference&lt;/code&gt;\n     &lt;/td&gt;\n     &lt;td&gt;\n       &lt;a href=\"/docs/api/liquid/objects/generic-file\"&gt;A generic_file object&lt;/a&gt;&lt;br&gt;&lt;br&gt;\n       &lt;a href=\"/docs/api/liquid/objects/media\"&gt;A media object (images and videos only)&lt;/a&gt;\n     &lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;number_integer&lt;/code&gt;&lt;br&gt;&lt;br&gt;\n        &lt;code&gt;number_decimal&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;&lt;a href=\"/docs/api/liquid/basics#number\"&gt;A number&lt;/a&gt;&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;date&lt;/code&gt;&lt;br&gt;&lt;br&gt;\n        &lt;code&gt;date_time&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;A date string. To format the string, use the &lt;a href=\"/docs/api/liquid/filters/date\"&gt;date&lt;/a&gt; filter.&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;url_reference&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;&lt;a href=\"/docs/api/liquid/basics#string\"&gt;A url string&lt;/a&gt;&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;json&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;&lt;a href=\"https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON\"&gt;A JSON object&lt;/a&gt;&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n       &lt;code&gt;boolean&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;&lt;a href=\"/docs/api/liquid/basics#boolean\"&gt;A boolean&lt;/a&gt;&lt;/td&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;color&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;&lt;a href=\"/docs/api/liquid/objects/color\"&gt;A color object&lt;/a&gt;&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;weight&lt;/code&gt;&lt;br&gt;&lt;br&gt;\n        &lt;code&gt;volume&lt;/code&gt;&lt;br&gt;&lt;br&gt;\n        &lt;code&gt;dimension&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;&lt;a href=\"/docs/api/liquid/objects/measurement\"&gt;A measurement object&lt;/a&gt;&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;rating&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;&lt;a href=\"/docs/api/liquid/objects/rating\"&gt;A rating object&lt;/a&gt;&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;\n        &lt;code&gt;money&lt;/code&gt;\n      &lt;/td&gt;\n      &lt;td&gt;&lt;a href=\"/docs/api/liquid/objects/money\"&gt;A money object, displayed in the customer's local (presentment) currency.&lt;/a&gt;&lt;/td&gt;\n    &lt;/tr&gt;\n  &lt;/tbody&gt;\n&lt;/table&gt;",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "untyped",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The value of the metafield.",
+      "name": "value"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "single_line_text_field",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "multi_line_text_field",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "rich_text_field",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "product_reference",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "collection_reference",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "variant_reference",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "page_reference",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "file_reference",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "number_integer",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "number_decimal",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "date",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "date_time",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "url_reference",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "json",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "boolean",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "color",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "weight",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "volume",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "dimension",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "rating",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "money",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The [type](/apps/metafields/types) of the metafield.",
+      "name": "type"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "&gt; Tip:\n&gt; To learn about metafield types, refer to [Metafield types](/apps/metafields/types).",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if the metafield is a list type. Returns `false` if not.",
+      "name": "list?"
+    }
+  ],
+  "summary": "A [metafield](/apps/metafields) attached to a parent object.",
+  "name": "metafield",
+  "examples": [
+    {
+      "name": "Access metafields",
+      "description": "The access path for metafields consists of two layers:\n\n- namespace - A grouping of metafields to prevent conflicts.\n- key - The metafield name.\n\nGiven this, you can access the metafield object with the following syntax:\n\n```liquid\n{{ resource.metafields.namespace.key }}\n```\n",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "Type: {{ product.metafields.information.directions.type }}\nValue: {{ product.metafields.information.directions.value }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "Accessing metafields of type `json`",
+      "description": "The `value` property of metafields of type `json` returns a [JSON object](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON). You can access the properties of this object directly in Liquid, either by name or 0-based index. You can also iterate through the properties.\n",
+      "syntax": "",
+      "path": "/products/charcoal",
+      "raw_liquid": "Temperature: {{ product.metafields.information.burn_temperature.value.temperature }}\nUnit: {{ product.metafields.information.burn_temperature.value['unit'] }}\n\n{% for property in product.metafields.information.burn_temperature.value -%}\n  {{ property.first | capitalize }}: {{ property.last }}\n{%- endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "Accessing metafields of type `list`",
+      "description": "The `value` property of metafields of type `list` returns an array. You can iterate through the array to access the values.\n",
+      "syntax": "",
+      "path": "/products/ground-mandrake-root",
+      "raw_liquid": "{% for item in product.metafields.information.combine_with.value -%}\n  {{ item.product.title }}\n{%- endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "",
+      "description": "&lt;br&gt;&lt;br&gt; If the list is of type `single_line_text_field`, then you can access the items in the array directly in Liquid using a 0-based index.\n",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "First item in list: {{ product.metafields.information.pickup_locations.value[0] }}\nLast item in list: {{ product.metafields.information.pickup_locations.value.last }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "Determining the length of a list metafield",
+      "description": "The way that you determine the length of a list metafield depends on its type:\n- **[Reference types](/docs/apps/custom-data/metafields/types#reference-types)**: Use the `count` property to determine the list length.\n- **Non-reference types**: These lists are rendered as arrays. Use the [`size`](/docs/api/liquid/filters/size) filter to determine the number of items in the array.\n",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "# list.product_reference\nNumber of similar products: {{ product.metafields.information.similar_products.value.count }}\n\n# list.single_line_text_field\nNumber of pickup locations: {{ product.metafields.information.pickup_locations.value.size }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "Deprecated metafields",
+      "description": "Deprecated metafields are older metafield types with limited functionality. The following metafield types are deprecated:\n\n- `integer`\n- `json_string`\n- `string`\n\nThese metafield types don't have the same metafield object properties mentioned in the previous sections. Instead, they return the metafield value directly.\n\nThe following table outlines the value type for each deprecated metafield type:\n\n| Metafield type | Value type |\n| --- | --- |\n| `integer` | [An integer](/docs/api/liquid/basics#number) |\n| `json_string` | [A JSON object](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON) |\n| `string` | [A string](/docs/api/liquid/basics#string) |\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "/products/health-potion",
+    "handle": "product.metafields.information.directions",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

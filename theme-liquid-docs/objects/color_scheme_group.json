@@ -1,0 +1,31 @@
+{
+  "access": {
+    "global": false,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; To learn about color schemes in themes, refer to [`color_scheme` setting](/themes/architecture/settings/input-settings#color_scheme).",
+  "properties": [],
+  "summary": "A color_scheme_group from a [`color_scheme_group` setting](/themes/architecture/settings/input-settings#color_scheme_group).",
+  "name": "color_scheme_group",
+  "examples": [
+    {
+      "name": "Referencing color_scheme_group settings directly",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{% for scheme in settings.color_schemes %}\n  .color-{{ scheme.id }} {\n    --color-background: {{ scheme.settings.background }};\n    --color-text: {{ scheme.settings.text }};\n  }\n{% endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "/",
+    "handle": "settings.color_schemes",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

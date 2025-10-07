@@ -1,0 +1,30 @@
+{
+  "category": "string",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Note:\n&gt; The `handleize` filter has an alias of `handle`.",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "{{ product.title | handleize }}\n{{ product.title | handle }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Converts a string into a [handle](/docs/api/liquid/basics#handles).",
+  "syntax": "string | handleize",
+  "name": "handleize"
+}

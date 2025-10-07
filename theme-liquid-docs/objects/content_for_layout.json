@@ -1,0 +1,27 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "Include the `content_for_layout` object in your [layout files](/themes/architecture/layouts) between the `&lt;body&gt;` and\n`&lt;/body&gt;` HTML tags.\n\n&gt; Note:\n&gt; The `content_for_layout` object is required in `theme.liquid`.",
+  "properties": [],
+  "summary": "Dynamically returns content based on the current [template](/themes/architecture/templates).",
+  "name": "content_for_layout",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ]
+}

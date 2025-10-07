@@ -1,0 +1,59 @@
+{
+  "category": "font",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "The `font_modify` filter requires two parameters. The first indicates which property should be modified and the second is\neither the new value, or modification amount, for that property.\n\n&gt; Tip:\n&gt; You can access every variant of the chosen font's family by using [`font.variants`](/docs/api/liquid/objects/font#font-variants).\n&gt; However, you can more easily access specific styles and weights by using the `font_modify` filter.\n\nThe following table outlines the valid font properties and modification values:\n\n&lt;table&gt;\n  &lt;thead&gt;\n    &lt;th&gt;Property&lt;/th&gt;\n    &lt;th&gt;Modification value&lt;/th&gt;\n    &lt;th&gt;Output&lt;/th&gt;\n  &lt;/thead&gt;\n  &lt;tbody&gt;\n    &lt;tr&gt;\n      &lt;td rowspan=3&gt;&lt;code&gt;style&lt;/code&gt;&lt;/td&gt;\n      &lt;td&gt;&lt;code&gt;normal&lt;/code&gt;&lt;/td&gt;\n      &lt;td&gt;Returns the normal variant of the same weight, if it exists.&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;&lt;code&gt;italic&lt;/code&gt;&lt;/td&gt;\n      &lt;td&gt;Returns the italic variant of the same weight, if it exists.&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;&lt;code&gt;oblique&lt;/code&gt;&lt;/td&gt;\n      &lt;td&gt;\n        &lt;p&gt;Returns the oblique variant of the same weight, if it exists.&lt;/p&gt;\n        &lt;p&gt;Oblique variants are similar to italic variants in appearance. All Shopify fonts have only oblique or italic variants, not both.&lt;/p&gt;\n      &lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td rowspan=7&gt;&lt;code&gt;weight&lt;/code&gt;&lt;/td&gt;\n      &lt;td&gt;&lt;code&gt;100&lt;/code&gt; &amp;rarr; &lt;code&gt;900&lt;/code&gt;&lt;/td&gt;\n      &lt;td&gt;Returns a variant of the same style with the given weight, if it exists.&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;&lt;code&gt;normal&lt;/code&gt;&lt;/td&gt;\n      &lt;td&gt;Returns a variant of the same style with a weight of &lt;code&gt;400&lt;/code&gt;, if it exists.&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;&lt;code&gt;bold&lt;/code&gt;&lt;/td&gt;\n      &lt;td&gt;Returns a variant of the same style with a weight of &lt;code&gt;700&lt;/code&gt;, if it exists.&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;&lt;code&gt;+100&lt;/code&gt; &amp;rarr; &lt;code&gt;+900&lt;/code&gt;&lt;/td&gt;\n      &lt;td&gt;\n        &lt;p&gt;Returns a variant of the same style with a weight incremented by the given value, if it exists.&lt;/p&gt;\n        &lt;p&gt;For example, if a font has a weight of &lt;code&gt;400&lt;/code&gt;, then using &lt;code&gt;+100&lt;/code&gt; would return the font with a weight of &lt;code&gt;500&lt;/code&gt;.&lt;/p&gt;\n      &lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;&lt;code&gt;-100&lt;/code&gt; &amp;rarr; &lt;code&gt;-900&lt;/code&gt;&lt;/td&gt;\n      &lt;td&gt;\n        &lt;p&gt;Returns a variant of the same style with a weight decremented by the given value, if it exists.&lt;/p&gt;\n        &lt;p&gt;For example, if a font has a weight of &lt;code&gt;400&lt;/code&gt;, then using &lt;code&gt;-100&lt;/code&gt; would return the font with a weight of &lt;code&gt;300&lt;/code&gt;.&lt;/p&gt;\n      &lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;&lt;code&gt;lighter&lt;/code&gt;&lt;/td&gt;\n      &lt;td&gt;Returns a lighter variant of the same style by applying the rules used by the &lt;a href=\"https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight#Meaning_of_relative_weights\"&gt;CSS &lt;code&gt;font-weight&lt;/code&gt; property&lt;/a&gt; and browser &lt;a href=\"https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight#Fallback_weights\"&gt;fallback weights&lt;/a&gt;, if it exists.&lt;/td&gt;\n    &lt;/tr&gt;\n    &lt;tr&gt;\n      &lt;td&gt;&lt;code&gt;bolder&lt;/code&gt;&lt;/td&gt;\n      &lt;td&gt;Returns a bolder variant of the same style by applying the rules used by the &lt;a href=\"https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight#Meaning_of_relative_weights\"&gt;CSS &lt;code&gt;font-weight&lt;/code&gt; property&lt;/a&gt; and browser &lt;a href=\"https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight#Fallback_weights\"&gt;fallback weights&lt;/a&gt;, if it exists.&lt;/td&gt;\n    &lt;/tr&gt;\n  &lt;/tbody&gt;\n&lt;/table&gt;",
+  "parameters": [
+    {
+      "description": "Font property to modify",
+      "name": "property",
+      "positional": true,
+      "required": true,
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "description": "The new value for the associated property.",
+      "name": "value",
+      "positional": true,
+      "required": true,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "font",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{%- assign bold_font = settings.type_body_font | font_modify: 'weight', 'bold' -%}\n\nh2 {\n  font-weight: {{ bold_font.weight }};\n}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "Non-existent font variants",
+      "description": "If the `font_modify` filter tries to create a font variant that doesn't exist, then it returns `nil`. To handle this, you can either assign a fallback value with the [`default` filter](/docs/api/liquid/filters/default), or check for `nil` before using the variant.\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{%- assign bold_font = settings.type_body_font | font_modify: 'weight', 'bold' -%}\n{%- assign italic_font = settings.type_body_font | font_modify: 'style', 'italic' -%}\n{%- assign heavy_font = settings.type_body_font | font_modify: 'weight', '900' | default: bold_font -%}\n{%- assign oblique_font = settings.type_body_font | font_modify: 'style', 'oblique' | default: italic_font -%}\n\nh2 {\n  font-style: {{ heavy_font.weight }};\n}\n\n.italic {\n  {% if oblique_font -%}\n    font-style: {{ oblique_font.style }};\n  {%- else -%}\n    font-style: {{ italic_font.style }};\n  {%- endif %}\n}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    }
+  ],
+  "summary": "Modifies a specific property of a given font.",
+  "syntax": "font | font_modify: string, string",
+  "name": "font_modify"
+}

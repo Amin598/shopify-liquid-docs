@@ -1,0 +1,79 @@
+{
+  "category": "html",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "The `time_tag` filter accepts the same parameters as Ruby's strftime method for formatting the date. For a list of shorthand\nformats, refer to the [Ruby documentation](https://ruby-doc.org/core-3.1.1/Time.html#method-i-strftime) or\n[strftime reference and sandbox](http://www.strfti.me/).",
+  "parameters": [
+    {
+      "description": "The desired date format.",
+      "name": "format",
+      "positional": false,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "description": "The format for the datetime attribute of the time element.",
+      "name": "datetime",
+      "positional": false,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/blogs/potion-notions/how-to-tell-if-you-have-run-out-of-invisibility-potion",
+      "raw_liquid": "{{ article.created_at | time_tag: '%B %d, %Y' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "format",
+      "description": "Specify a locale-aware date format. Accepts the following values:\n\n- `abbreviated_date`\n- `basic`\n- `date`\n- `date_at_time`\n- `default`\n- `on_date`\n- `short` (deprecated)\n- `long` (deprecated)\n\n&gt; Note:\n&gt; You can also [define custom formats](/docs/api/liquid/filters/date-setting-format-options-in-locale-files) in your theme's locale files.\n",
+      "syntax": "string | time_tag: format: string",
+      "path": "/blogs/potion-notions/how-to-tell-if-you-have-run-out-of-invisibility-potion",
+      "raw_liquid": "{{ article.created_at | time_tag: format: 'abbreviated_date' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "datetime",
+      "description": "By default, the value of the `datetime` attribute of the `&lt;time&gt;` tag is formatted as `YYYY-MM-DDThh:mm:ssTZD`. However, you can specify a custom format with [strftime shorthand formats](https://ruby-doc.org/core-3.1.2/Time.html#method-i-strftime).\n",
+      "syntax": "string | time_tag: datetime: string",
+      "path": "/blogs/potion-notions/how-to-tell-if-you-have-run-out-of-invisibility-potion",
+      "raw_liquid": "{{ article.created_at | time_tag: '%B %d, %Y', datetime: '%Y-%m-%d' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "Setting format options in locale files",
+      "description": "You can define custom date formats in your [theme's storefront locale files](/themes/architecture/locales/storefront-locale-files). These custom formats should be included in a `date_formats` category:\n\n```json\n\"date_formats\": {\n  \"month_day_year\": \"%B %d, %Y\"\n}\n```\n",
+      "syntax": "",
+      "path": "/blogs/potion-notions/how-to-tell-if-you-have-run-out-of-invisibility-potion",
+      "raw_liquid": "{{ article.created_at | time_tag: format: 'month_day_year' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Converts a timestamp into an HTML `&lt;time&gt;` tag.",
+  "syntax": "string | time_tag: string",
+  "name": "time_tag"
+}

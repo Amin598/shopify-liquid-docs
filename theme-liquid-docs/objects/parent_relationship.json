@@ -1,0 +1,42 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "line_item",
+        "property": "parent_relationship"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "line_item",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The parent line item for the nested cart line item.",
+      "name": "parent"
+    }
+  ],
+  "summary": "Information about the parent relationship for a nested cart line item.",
+  "name": "parent_relationship",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

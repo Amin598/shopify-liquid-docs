@@ -1,0 +1,270 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "You can use `request.design_mode` to control theme behavior depending on whether the theme is being viewed in the editor.\nFor example, you can prevent session data from being tracked by tracking scripts in the theme editor.\n\n&gt; Caution:\n&gt; You shouldn't use `request.design_mode` to change customer-facing functionality. The theme editor preview should match\n&gt; what the merchant's customers see on the live store.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if the request is being made from within the theme editor. Returns `false` if not.",
+      "name": "design_mode"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "You can use `request.visual_preview_mode` to control theme behavior depending on whether the theme is being viewed in the editor's visual section preview.\nFor example, you can remove any scripts that interefere with how the section is displayed.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if the request is being made from within the theme editor's visual section preview. Returns `false` if not.",
+      "name": "visual_preview_mode"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "404",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "article",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "blog",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "captcha",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "cart",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "collection",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "list-collections",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/account",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/activate_account",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/addresses",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/login",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/order",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/register",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "customers/reset_password",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "gift_card",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "index",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "metaobject",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "page",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "password",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "policy",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "product",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "search",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The type of page being requested.",
+      "name": "page_type"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The domain that the request is hosted on.",
+      "name": "host"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [
+        {
+          "name": "Create a context-aware absolute URL",
+          "description": "You can use `request.origin` with any object, object property, or filter that returns a relative URL to build a context-aware absolute URL.\n",
+          "syntax": "",
+          "path": "/products/health-potion",
+          "raw_liquid": "{{ product.selected_variant.url | default: product.url | prepend: request.origin }}",
+          "parameter": false,
+          "display_type": "text",
+          "show_data_tab": true
+        }
+      ],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The protocol and host of the request.",
+      "name": "origin"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "&gt; Note:\n&gt; If the current path is for a page that doesn't exist, then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The path of the request.",
+      "name": "path"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "shop_locale",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The locale of the request.",
+      "name": "locale"
+    }
+  ],
+  "summary": "Information about the current URL and the associated page.",
+  "name": "request",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "request",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

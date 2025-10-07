@@ -1,0 +1,50 @@
+{
+  "category": "media",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [
+    {
+      "description": "The dimensions of the media's poster image.",
+      "name": "image_size",
+      "positional": false,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/potion-beats",
+      "raw_liquid": "{% for media in product.media %}\n  {{- media | media_tag }}\n{% endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "image_size",
+      "description": "Specify the dimensions of the media's poster image in pixels.",
+      "syntax": "media | media_tag: image_size: string",
+      "path": "/products/potion-beats",
+      "raw_liquid": "{% for media in product.media %}\n  {{- media | media_tag: image_size: '400x' }}\n{% endfor %}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": false
+    }
+  ],
+  "summary": "Generates an appropriate HTML tag for a given media object.",
+  "syntax": "media | media_tag",
+  "name": "media_tag"
+}

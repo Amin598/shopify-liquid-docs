@@ -1,0 +1,348 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": [
+      "cart"
+    ]
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if any of the products in the cart require shipping. Returns `false` if not.",
+      "name": "requires_shipping"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "To learn more about capturing cart notes, refer to the [`cart` template](/themes/architecture/templates/cart#support-cart-notes-and-attributes).",
+      "examples": [
+        {
+          "name": "Capture cart notes",
+          "description": "To capture a cart note, include an HTML input such as a `&lt;textarea&gt;` with an attribute of `name=\"note\"` within the cart `&lt;form&gt;`.\n\n```liquid\n&lt;label&gt;Gift note:&lt;/label&gt;\n&lt;textarea name=\"note\"&gt;&lt;/textarea&gt;\n```\n\n&gt; Note:\n&gt; There can only be one instance of `{{ cart.note }}` on the cart page. If there are multiple instances,\n&gt; then the one that comes latest in the Document Object Model (DOM) will be submitted with the form.\n",
+          "syntax": "",
+          "path": "/cart",
+          "raw_liquid": "",
+          "parameter": false,
+          "display_type": "text",
+          "show_data_tab": true
+        }
+      ],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Additional information captured with the cart.",
+      "name": "note"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The number of items in the cart.",
+      "name": "item_count"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The value is output in the customer's local (presentment) currency.\n\nFor currencies without subunits, such as JPY and KRW, tenths and hundredths of a unit are appended. For example, 1000 Japanese yen is output as 100000.\n\n&gt; Tip:\n&gt; Use [money filters](/docs/api/liquid/filters/money-filters) to output a formatted amount.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The total price of all of the items in the cart in the currency's subunit, after discounts have been applied.",
+      "name": "total_price"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The value is output in the customer's local (presentment) currency.\n\nFor currencies without subunits, such as JPY and KRW, tenths and hundredths of a unit are appended. For example, 1000 Japanese yen is output as 100000.\n\n&gt; Tip:\n&gt; Use [money filters](/docs/api/liquid/filters/money-filters) to output a formatted price.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The amount that the customer will be charged at checkout in the currency's subunit.",
+      "name": "checkout_charge_amount"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The value is output in the customer's local (presentment) currency.\n\nFor currencies without subunits, such as JPY and KRW, tenths and hundredths of a unit are appended. For example, 1000 Japanese yen is output as 100000.\n\n&gt; Tip:\n&gt; Use [money filters](/docs/api/liquid/filters/money-filters) to output a formatted amount.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The total price of all of the items in the cart in the currency's subunit, before discounts have been applied.",
+      "name": "original_total_price"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The value is output in the customer's local (presentment) currency.\n\nFor currencies without subunits, such as JPY and KRW, tenths and hundredths of a unit are appended. For example, 1000 Japanese yen is output as 100000.\n\n&gt; Tip:\n&gt; Use [money filters](/docs/api/liquid/filters/money-filters) to output a formatted amount.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The total price of all of the items in the cart in the currency's subunit, after any line item discounts. This\ndoesn't include taxes (unless taxes are included in the prices), cart discounts, or shipping costs.",
+      "name": "items_subtotal_price"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The value is output in the customer's local (presentment) currency.\n\nFor currencies without subunits, such as JPY and KRW, tenths and hundredths of a unit are appended. For example, 1000 Japanese yen is output as 100000.\n\n&gt; Tip:\n&gt; Use [money filters](/docs/api/liquid/filters/money-filters) to output a formatted amount.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The total amount of all discounts (the amount saved) for the cart in the currency's subunit.",
+      "name": "total_discount"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "line_item"
+        }
+      ],
+      "summary": "The line items in the cart.",
+      "name": "items"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if there are no items in the cart. Return's `false` if there are.",
+      "name": "empty?"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If the store uses multi-currency, then this is the same as the customer's local\n(presentment) currency. Otherwise, it's the same as the store currency.\n\n&gt; Tip:\n&gt; You can output the store's available currencies using [`shop.enabled_currencies`](/docs/api/liquid/objects/shop#shop-enabled_currencies).",
+      "examples": [],
+      "return_type": [],
+      "summary": "The currency of the cart.",
+      "name": "currency"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "&gt; Tip:\n&gt; Use the [`weight_with_unit`](/docs/api/liquid/filters/weight_with_unit) filter to format the weight in\n&gt; [the store's format](https://www.shopify.com/admin/settings/general), or override the default unit.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The total weight of all of the items in the cart in grams.",
+      "name": "total_weight"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [
+        {
+          "name": "Display discount applications",
+          "description": "",
+          "syntax": "",
+          "path": "/cart",
+          "raw_liquid": "{% for discount_application in cart.discount_applications %}\n  Discount name: {{ discount_application.title }}\n  Savings: -{{ discount_application.total_allocated_amount | money }}\n{% endfor %}",
+          "parameter": false,
+          "display_type": "text",
+          "show_data_tab": true
+        }
+      ],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "discount_application"
+        }
+      ],
+      "summary": "The discount applications for the cart.",
+      "name": "discount_applications"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "To learn more about capturing cart attributes, refer to the [`cart` template](/themes/architecture/templates/cart#support-cart-notes-and-attributes).",
+      "examples": [
+        {
+          "name": "Capture cart attributes",
+          "description": "To capture a cart attribute, include an HTML input with an attribute of `name=\"attributes[attribute-name]\"` within the cart `&lt;form&gt;`.\n\n```liquid\n&lt;label&gt;What do you want engraved on your cauldron?&lt;/label&gt;\n&lt;input type=\"text\" name=\"attributes[cauldron-engraving]\" value=\"{{ cart.attributes.cauldron-engraving }}\" /&gt;\n```\n\n&gt; Tip:\n&gt; You can add a double underscore `__` prefix to an attribute name to make it private. Private attributes behave like other cart attributes, except that they can't be read from Liquid or the Ajax API.\n&gt; You can use them for data that doesn't affect the page rendering, which allows for more effective page caching.\n",
+          "syntax": "",
+          "path": "/cart",
+          "raw_liquid": "",
+          "parameter": false,
+          "display_type": "text",
+          "show_data_tab": true
+        }
+      ],
+      "return_type": [
+        {
+          "type": "untyped",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Additional attributes entered by the customer with the cart.",
+      "name": "attributes"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [
+        {
+          "name": "Display cart-level discount applications",
+          "description": "",
+          "syntax": "",
+          "path": "/cart",
+          "raw_liquid": "{% for discount_application in cart.cart_level_discount_applications %}\n  Discount name: {{ discount_application.title }}\n  Savings: -{{ discount_application.total_allocated_amount | money }}\n{% endfor %}",
+          "parameter": false,
+          "display_type": "text",
+          "show_data_tab": true
+        }
+      ],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "discount_application"
+        }
+      ],
+      "summary": "The cart-specific discount applications for the cart.",
+      "name": "cart_level_discount_applications"
+    },
+    {
+      "deprecated": true,
+      "deprecation_reason": "Deprecated because not all discount types and details are available.\n\nThe `cart.discounts` property has been replaced by [`cart.discount_applications`](/docs/api/liquid/objects/cart#cart-discount_applications).",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "discount"
+        }
+      ],
+      "summary": "The discounts applied to the cart.",
+      "name": "discounts"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "This can be set in a store’s [tax settings](https://www.shopify.com/admin/settings/taxes).\n\nIf the store includes or exclude tax [based on the customer’s country](https://help.shopify.com/manual/taxes/location#include-or-exclude-tax-based-on-your-customers-country),\nthen the value reflects the tax requirements of the customer’s country.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if taxes are included in the prices of products in the cart. Returns `false` if not.",
+      "name": "taxes_included"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if duties are included in the prices of products in the cart. Returns `false` if not.",
+      "name": "duties_included"
+    }
+  ],
+  "summary": "A customer’s cart.",
+  "name": "cart",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "cart",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

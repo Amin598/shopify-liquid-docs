@@ -1,0 +1,50 @@
+{
+  "category": "font",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [
+    {
+      "description": "Choose to return the URL for the font in `woff` format, instead of `woff2`.",
+      "name": "font_type",
+      "positional": true,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ settings.type_header_font | font_url }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "woff format",
+      "description": "By default, the `font_url` filter returns the [CDN URL](/themes/best-practices/performance/platform#shopify-cdn) for the font in `woff2` format. However, you can also choose `woff` format.\n",
+      "syntax": "font | font_url: string",
+      "path": "/",
+      "raw_liquid": "{{ settings.type_header_font | font_url: 'woff' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": false
+    }
+  ],
+  "summary": "Returns the [CDN URL](/themes/best-practices/performance/platform#shopify-cdn) for the provided font in `woff2` format.",
+  "syntax": "font | font_url",
+  "name": "font_url"
+}

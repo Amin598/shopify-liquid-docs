@@ -1,0 +1,39 @@
+{
+  "access": {
+    "global": false,
+    "parents": [],
+    "template": [
+      "robots.txt.liquid"
+    ]
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; You can [customize the `robots.txt` file](/themes/seo/robots-txt) with the [`robots.txt.liquid` template](/themes/architecture/templates/robots-txt-liquid).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "group"
+        }
+      ],
+      "summary": "The rule groups.",
+      "name": "default_groups"
+    }
+  ],
+  "summary": "The default rule groups for the `robots.txt` file.",
+  "name": "robots",
+  "examples": [],
+  "json_data": {
+    "path": "/robots.txt",
+    "handle": "robots",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

@@ -1,0 +1,28 @@
+{
+  "category": "html",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Note:\n&gt; If you reference [color settings](/themes/architecture/settings/input-settings#color) inside `style` tags, then\n&gt; the associated CSS rules will update as the setting is changed in the theme editor, without a page refresh.",
+  "parameters": [],
+  "summary": "Generates an HTML `&lt;style&gt;` tag with an attribute of `data-shopify`.",
+  "name": "style",
+  "syntax": "{% style %}\n  CSS_rules\n{% endstyle %}",
+  "syntax_keywords": [
+    {
+      "keyword": "CSS_rules",
+      "description": "The desired CSS rules for the `&lt;style&gt;` tag."
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{% style %}\n  .h1 {\n    color: {{ settings.colors_accent_1 }};\n  }\n{% endstyle %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ]
+}

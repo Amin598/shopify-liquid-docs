@@ -1,0 +1,122 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "store_availability",
+        "property": "location"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; The `location` object is defined only if one or more locations has [local pickup](https://help.shopify.com/manual/shipping/setting-up-and-managing-your-shipping/local-methods/local-pickup)\n&gt; enabled.",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The location's ID.",
+      "name": "id"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The location's name.",
+      "name": "name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "address",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The location's address.",
+      "name": "address"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If the location's address isn't verified, then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The latitude of the location's address.",
+      "name": "latitude"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If the location's address isn't verified, then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The longitude of the location's address.",
+      "name": "longitude"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "&gt; Tip:\n&gt; To learn about how to create metafields, refer to [Create and manage metafields](/apps/metafields/manage) or visit\n&gt; the [Shopify Help Center](https://help.shopify.com/manual/metafields).",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "untyped",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The [metafields](/docs/api/liquid/objects/metafield) applied to the location.",
+      "name": "metafields"
+    }
+  ],
+  "summary": "A store [location](https://help.shopify.com/manual/locations).",
+  "name": "location",
+  "examples": [],
+  "json_data": {
+    "path": "/products/health-potion?variant=39897499729985",
+    "handle": "product.selected_variant.store_availabilities[0].location",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

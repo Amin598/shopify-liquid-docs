@@ -1,0 +1,20 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "Include the `content_for_header` object in your [layout files](/themes/architecture/layouts) between the `&lt;head&gt;` and\n`&lt;/head&gt;` HTML tags.\n\nYou shouldn't try to modify or parse the `content_for_header` object because the contents are subject to change, which can\nchange the behaviour of your code.\n\n&gt; Note:\n&gt; The `content_for_header` object is required in `theme.liquid`.",
+  "properties": [],
+  "summary": "Dynamically returns all scripts required by Shopify.",
+  "name": "content_for_header",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

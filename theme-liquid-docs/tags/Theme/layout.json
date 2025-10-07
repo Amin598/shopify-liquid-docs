@@ -1,0 +1,28 @@
+{
+  "category": "theme",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "summary": "Specify which [layout](/themes/architecture/layouts) to use.",
+  "name": "layout",
+  "syntax": "{% layout name %}",
+  "syntax_keywords": [
+    {
+      "keyword": "name",
+      "description": "The name of the layout file you want to use, wrapped in quotes, or `none` for no layout."
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "By default, the `theme.liquid` layout is used. The `layout` tag allows you to specify an alternate layout, or use no layout.\n\n```liquid\n{% layout 'full-width' %}\n{% layout none %}\n```\n",
+      "syntax": "",
+      "path": "",
+      "raw_liquid": "",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ]
+}

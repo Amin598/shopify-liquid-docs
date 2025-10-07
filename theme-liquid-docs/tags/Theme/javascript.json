@@ -1,0 +1,17 @@
+{
+  "category": "theme",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "Each section, block or snippet can have only one `{% javascript %}` tag.\n\nTo learn more about how JavaScript that's defined between the `javascript` tags is loaded and run, refer to the documentation for [javascript tags](/storefronts/themes/best-practices/javascript-and-stylesheet-tags#javascript).\n&gt; Caution:\n&gt; Liquid isn't rendered inside of `{% javascript %}` tags. Including Liquid code can cause syntax errors.",
+  "parameters": [],
+  "summary": "JavaScript code included in [section](/storefronts/themes/architecture/sections), [block](/storefronts/themes/architecture/blocks) and [snippet](/storefronts/themes/architecture/snippets) files.",
+  "name": "javascript",
+  "syntax": "{% javascript %}\n  javascript_code\n{% endjavascript %}",
+  "syntax_keywords": [
+    {
+      "keyword": "javascript_code",
+      "description": "The JavaScript code for the section, block or snippet."
+    }
+  ],
+  "examples": []
+}

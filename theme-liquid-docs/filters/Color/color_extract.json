@@ -1,0 +1,40 @@
+{
+  "category": "color",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "Accepts the following color components:\n\n- `alpha`\n- `red`\n- `green`\n- `blue`\n- `hue`\n- `saturation`\n- `lightness`",
+  "parameters": [
+    {
+      "description": "The color component that you want to extract.",
+      "name": "color_component",
+      "positional": true,
+      "required": true,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "number",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ '#EA5AB9' | color_extract: 'red' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Extracts a specific color component from a given color.",
+  "syntax": "string | color_extract: string",
+  "name": "color_extract"
+}

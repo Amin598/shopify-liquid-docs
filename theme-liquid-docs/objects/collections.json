@@ -1,0 +1,48 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [],
+  "summary": "All of the [collections](/docs/api/liquid/objects/collection) on a store.",
+  "name": "collections",
+  "examples": [
+    {
+      "name": "Iterate over the collections",
+      "description": "You can iterate over `collections` to build a collection list.\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{% for collection in collections %}\n  {{- collection.title | link_to: collection.url }}\n{% endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "Access a specific collection",
+      "description": "You can use `collections` to access a collection by its [handle](/docs/api/liquid/basics#handles).\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{% for product in collections['sale-potions'].products %}\n  {{- product.title | link_to: product.url }}\n{% endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "array",
+      "name": "",
+      "description": "",
+      "array_value": "collection"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Note:\n&gt; The `all_products` object has a limit of 20 unique handles per page. If you want more than 20 products,\nthen consider using a collection instead.",
+  "properties": [],
+  "summary": "All of the products on a store.",
+  "name": "all_products",
+  "examples": [
+    {
+      "name": "",
+      "description": "You can use `all_products` to access a product by its [handle](/docs/api/liquid/basics#handles). This returns the [`product`](/docs/api/liquid/objects/product) object for the specified product. If the product isn't found, then `empty` is returned.",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ all_products['love-potion'].title }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "array",
+      "name": "",
+      "description": "",
+      "array_value": "product"
+    }
+  ]
+}

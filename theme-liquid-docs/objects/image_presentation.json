@@ -1,0 +1,42 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "image",
+        "property": "presentation"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "focal_point",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The focal point for the image.",
+      "name": "focal_point"
+    }
+  ],
+  "summary": "The presentation settings for an image.",
+  "name": "image_presentation",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

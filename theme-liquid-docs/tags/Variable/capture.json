@@ -1,0 +1,32 @@
+{
+  "category": "variable",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "You can create complex strings with Liquid logic and variables.\n\n&gt; Caution:\n&gt; Predefined Liquid objects can be overridden by variables with the same name.\n&gt; To make sure that you can access all Liquid objects, make sure that your variable name doesn't match a predefined object's name.",
+  "parameters": [],
+  "summary": "Creates a new variable with a string value.",
+  "name": "capture",
+  "syntax": "{% capture variable %}\n  value\n{% endcapture %}",
+  "syntax_keywords": [
+    {
+      "keyword": "variable",
+      "description": "The name of the variable being created."
+    },
+    {
+      "keyword": "value",
+      "description": "The value you want to assign to the variable."
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "{%- assign up_title = product.title | upcase -%}\n{%- assign down_title = product.title | downcase -%}\n{%- assign show_up_title = true -%}\n\n{%- capture title -%}\n  {% if show_up_title -%}\n    Upcase title: {{ up_title }}\n  {%- else -%}\n    Downcase title: {{ down_title }}\n  {%- endif %}\n{%- endcapture %}\n\n{{ title }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ]
+}

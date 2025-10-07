@@ -1,0 +1,17 @@
+{
+  "category": "theme",
+  "deprecated": true,
+  "deprecation_reason": "Deprecated because the way that variables are handled reduces performance and makes code harder to both read and maintain.\n\nThe `include` tag has been replaced by [`render`](/docs/api/liquid/tags/render).",
+  "description": "Inside the snippet, you can access and alter variables that are [created](/docs/api/liquid/tags/variable-tags) outside of the\nsnippet.",
+  "parameters": [],
+  "summary": "Renders a [snippet](/themes/architecture/snippets).",
+  "name": "include",
+  "syntax": "{% include 'filename' %}",
+  "syntax_keywords": [
+    {
+      "keyword": "filename",
+      "description": "The name of the snippet to render, without the `.liquid` extension."
+    }
+  ],
+  "examples": []
+}

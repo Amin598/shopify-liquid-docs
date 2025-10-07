@@ -1,0 +1,85 @@
+{
+  "access": {
+    "global": false,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "Product recommendations become more accurate over time as new orders and product data become available. To learn more about\nhow product recommendations are generated, refer to [Product recommendations](/themes/product-merchandising/recommendations).\n\n&gt; Note:\n&gt; The `recommendations` object returns products only when rendered in a section using the [Product Recommendations API](/api/ajax/reference/product-recommendations)\n&gt; and the [Section Rendering API](/api/section-rendering). To learn about how to include product recommendations in your theme,\n&gt; refer to [Show product recommendations](/themes/product-merchandising/recommendations/show-product-recommendations).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` when being referenced inside a section that's been rendered using the Product Recommendations API and\nthe Section Rendering API. Returns `false` if not.",
+      "name": "performed?"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If `performed?` is `false`, then an [EmptyDrop](/docs/api/liquid/basics#emptydrop) is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "product"
+        }
+      ],
+      "summary": "The recommended products.",
+      "name": "products"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If `performed?` is `false`, then 0 is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The number of recommended products.",
+      "name": "products_count"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If `performed?` is `false`, then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The recommendation intent.",
+      "name": "intent"
+    }
+  ],
+  "summary": "Product recommendations for a specific product based on sales data, product descriptions, and collection relationships.",
+  "name": "recommendations",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": "{\"products\":[],\"products_count\":4,\"performed?\":true}"
+  },
+  "return_type": []
+}

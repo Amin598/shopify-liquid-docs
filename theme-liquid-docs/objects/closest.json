@@ -1,0 +1,117 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "This drop is used to hold resources of different types that are the closest to the current context. These resources can be of type `product`, `collection`, `article`, `blog`, `page`, or `metaobject`.\nThe resources of different types within the closest drop can be:\n - The currently rendered section or theme block resource setting of the same type\n - The currently rendered theme block's ancestor resource setting of the same type\n - The currently rendered template resource of the same type\n - Assigned via {% content_for %} tag\n\n&gt; Tip:\n&gt; To learn about how closest drop in theme settings can be used, refer to [Dynamic sources](/storefronts/themes/architecture/blocks/theme-blocks/dynamic-sources#accessing-the-closest-resource).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The product resource that is the closest to the current context.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "product",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Closest product resource",
+      "name": "product"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The collection resource that is the closest to the current context.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "collection",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Closest collection resource",
+      "name": "collection"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The article resource that is the closest to the current context.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "article",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Closest article resource",
+      "name": "article"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The blog resource that is the closest to the current context.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "blog",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Closest blog resource",
+      "name": "blog"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The page resource that is the closest to the current context.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "page",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Closest page resource",
+      "name": "page"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The metaobject resources that are the closest to the current context.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "metaobject",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Closest metaobject resources",
+      "name": "metaobject"
+    }
+  ],
+  "summary": "A drop that holds resources of different types that are the closest to the current context",
+  "name": "closest",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

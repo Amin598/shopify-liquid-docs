@@ -1,0 +1,126 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "company_location",
+        "property": "company"
+      },
+      {
+        "object": "customer",
+        "property": "current_company"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "To learn about B2B in themes, refer to [Support B2B customers in your theme](/themes/pricing-payments/b2b).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The ID of the company.",
+      "name": "id"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the company.",
+      "name": "name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The external ID of the company.",
+      "name": "external_id"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "company_location"
+        }
+      ],
+      "summary": "The company locations that the current customer has access to, or can interact with.",
+      "name": "available_locations"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The number of company locations associated with the customer's company.",
+      "name": "available_locations_count"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "&gt; Tip:\n&gt; To learn about how to create metafields, refer to [Create and manage metafields](/apps/metafields/manage) or visit\n&gt; the [Shopify Help Center](https://help.shopify.com/manual/metafields).",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "metafield"
+        }
+      ],
+      "summary": "The [metafields](/docs/api/liquid/objects/metafield) applied to the company.",
+      "name": "metafields"
+    }
+  ],
+  "summary": "A company that a [customer](/docs/api/liquid/objects/customer) is purchasing for.",
+  "name": "company",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "customer.company_available_locations[0].company",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

@@ -1,0 +1,50 @@
+{
+  "category": "html",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "Accepts the following placeholder names:\n\n| Outline illustrations | Color illustrations |\n| --- | --- |\n| &lt;ul&gt;&lt;li&gt;`product-1`&lt;/li&gt;&lt;li&gt;`product-2`&lt;/li&gt;&lt;li&gt;`product-3`&lt;/li&gt;&lt;li&gt;`product-4`&lt;/li&gt; &lt;li&gt;`product-5`&lt;/li&gt;&lt;li&gt;`product-6`&lt;/li&gt;&lt;li&gt;`collection-1`&lt;/li&gt;&lt;li&gt;`collection-2`&lt;/li&gt;&lt;li&gt;`collection-3`&lt;/li&gt;&lt;li&gt;`collection-4`&lt;/li&gt;&lt;li&gt;`collection-5`&lt;/li&gt;&lt;li&gt;`collection-6`&lt;/li&gt;&lt;li&gt;`lifestyle-1`&lt;/li&gt;&lt;li&gt;`lifestyle-2`&lt;/li&gt;&lt;li&gt;`image`&lt;/li&gt;&lt;/ul&gt; | &lt;ul&gt;&lt;li&gt;`product-apparel-1`&lt;/li&gt;&lt;li&gt;`product-apparel-2`&lt;/li&gt;&lt;li&gt;`product-apparel-3`&lt;/li&gt;&lt;li&gt;`product-apparel-4`&lt;/li&gt;&lt;li&gt;`collection-apparel-1`&lt;/li&gt;&lt;li&gt;`collection-apparel-2`&lt;/li&gt;&lt;li&gt;`collection-apparel-3`&lt;/li&gt;&lt;li&gt;`collection-apparel-4`&lt;/li&gt;&lt;li&gt;`hero-apparel-1`&lt;/li&gt;&lt;li&gt;`hero-apparel-2`&lt;/li&gt;&lt;li&gt;`hero-apparel-3`&lt;/li&gt;&lt;li&gt;`blog-apparel-1`&lt;/li&gt;&lt;li&gt;`blog-apparel-2`&lt;/li&gt;&lt;li&gt;`blog-apparel-3`&lt;/li&gt;&lt;li&gt;`detailed-apparel-1`&lt;/li&gt;&lt;/ul&gt; |",
+  "parameters": [
+    {
+      "description": "The desired `class` attribute.",
+      "name": "class",
+      "positional": true,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ 'collection-1' | placeholder_svg_tag }}",
+      "parameter": false,
+      "display_type": "html",
+      "show_data_tab": true
+    },
+    {
+      "name": "class",
+      "description": "Specify the `class` attribute for the `&lt;svg&gt;` tag.",
+      "syntax": "string | placeholder_svg_tag: string",
+      "path": "/",
+      "raw_liquid": "{{ 'collection-1' | placeholder_svg_tag: 'custom-class' }}",
+      "parameter": true,
+      "display_type": "html",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Generates an HTML `&lt;svg&gt;` tag for a given placeholder name.",
+  "syntax": "string | placeholder_svg_tag",
+  "name": "placeholder_svg_tag"
+}

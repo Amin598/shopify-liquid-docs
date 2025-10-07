@@ -1,0 +1,154 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "article",
+        "property": "user"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; The information returned by the `user` object can be edited on the [**Account** page](https://www.shopify.com/admin/settings/account)\n&gt; of the Shopify admin.",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if the author is the account owner of the store. Returns `false` if not.",
+      "name": "account_owner"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If no bio is specified, then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The bio associated with the author's account.",
+      "name": "bio"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The email associated with the author's account.",
+      "name": "email"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The first name associated with the author's account.",
+      "name": "first_name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If no personal website is specified, then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The URL for the personal website associated with the author's account.",
+      "name": "homepage"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If no image is specified, then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "image",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The image associated with the author's account.",
+      "name": "image"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The last name associated with the author's account.",
+      "name": "last_name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The first and last name associated with the author's account.",
+      "name": "name"
+    }
+  ],
+  "summary": "The author of a blog article.",
+  "name": "user",
+  "examples": [],
+  "json_data": {
+    "path": "/blogs/potion-notions/how-to-tell-if-you-have-run-out-of-invisibility-potion",
+    "handle": "article.user",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

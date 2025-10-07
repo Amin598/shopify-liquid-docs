@@ -1,0 +1,38 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "An attribute called `data-provinces` is set for each `&lt;option&gt;`, and contains a JSON-encoded array of the\ncountry or region's subregions. If a country doesn't have any subregions, then an empty array is set for\nits `data-provinces` attribute.\n\n&gt; Tip:\n&gt; To return only the countries and regions included in the store's shipping zones, use the [`country_option_tags` object](/docs/api/liquid/objects/country_option_tags).",
+  "properties": [],
+  "summary": "Creates an `&lt;option&gt;` tag for each country.",
+  "name": "all_country_option_tags",
+  "examples": [
+    {
+      "name": "",
+      "description": "You can wrap the `all_country_option_tags` object in `&lt;select&gt;` tags to build a country option selector.\n\n```liquid\n&lt;select name=\"country\"&gt;\n  {{ all_country_option_tags }}\n&lt;/select&gt;\n```\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ]
+}

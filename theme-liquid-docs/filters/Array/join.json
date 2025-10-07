@@ -1,0 +1,40 @@
+{
+  "category": "array",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/collections/sale-potions",
+      "raw_liquid": "{{ collection.all_tags | join }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "Custom separator",
+      "description": "You can specify a custom separator for the joined items.\n",
+      "syntax": "array | join: string",
+      "path": "/collections/sale-potions",
+      "raw_liquid": "{{ collection.all_tags | join: ', ' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Combines all of the items in an array into a single string, separated by a space.",
+  "syntax": "array | join",
+  "name": "join"
+}

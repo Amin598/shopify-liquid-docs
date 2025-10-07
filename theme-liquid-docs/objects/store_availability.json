@@ -1,0 +1,90 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "variant",
+        "property": "store_availabilities"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "If a location doesn't stock a variant, then there won't be a `store_availability` for that variant and location.\n\n&gt; Note:\n&gt; The `store_availability` object is defined only if one or more locations has [local pickup](https://help.shopify.com/manual/shipping/setting-up-and-managing-your-shipping/local-methods/local-pickup)\n&gt; enabled.",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if the variant has available inventory at the location. Returns `false` if not.",
+      "name": "available"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if the location has pickup enabled. Returns `false` if not.",
+      "name": "pick_up_enabled"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "&gt; Tip:\n&gt; This value can be configured in the Shopify admin. To learn more, visit the [Shopify Help Center](https://help.shopify.com/en/manual/sell-in-person/shopify-pos/order-management/local-pickup-for-online-orders#manage-preferences-for-a-local-pickup-location).",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The amount of time that it takes for pickup orders to be ready at the location.",
+      "name": "pick_up_time"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "location",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The location that the variant is stocked at.",
+      "name": "location"
+    }
+  ],
+  "summary": "A variant's inventory information for a physical store location.",
+  "name": "store_availability",
+  "examples": [],
+  "json_data": {
+    "path": "/products/health-potion?variant=39897499729985",
+    "handle": "product.selected_variant.store_availabilities[0]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

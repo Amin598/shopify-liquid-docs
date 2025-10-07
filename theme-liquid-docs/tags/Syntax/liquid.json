@@ -1,0 +1,28 @@
+{
+  "category": "syntax",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "Because the tags don't have delimeters, each tag needs to be on its own line.\n\n&gt; Tip:\n&gt; Use the [`echo` tag](/docs/api/liquid/tags/echo) to output an expression inside `liquid` tags.",
+  "parameters": [],
+  "summary": "Allows you to have a block of Liquid without delimeters on each tag.",
+  "name": "liquid",
+  "syntax": "{% liquid\n  expression\n%}",
+  "syntax_keywords": [
+    {
+      "keyword": "expression",
+      "description": "The expression to be rendered inside the `liquid` tag."
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "{% liquid\n  # Show a message that's customized to the product type\n\n  assign product_type = product.type | downcase\n  assign message = ''\n\n  case product_type\n    when 'health'\n      assign message = 'This is a health potion!'\n    when 'love'\n      assign message = 'This is a love potion!'\n    else\n      assign message = 'This is a potion!'\n  endcase\n\n  echo message\n%}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ]
+}

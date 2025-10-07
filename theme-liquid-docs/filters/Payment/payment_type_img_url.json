@@ -1,0 +1,30 @@
+{
+  "category": "payment",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{% for type in shop.enabled_payment_types %}\n&lt;img src=\"{{ type | payment_type_img_url }}\" width=\"50\" height=\"50\" /&gt;\n{% endfor %}",
+      "parameter": false,
+      "display_type": "html",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Returns the URL for an SVG image of a given [payment type](/docs/api/liquid/objects/shop#shop-enabled_payment_types).",
+  "syntax": "string | payment_type_img_url",
+  "name": "payment_type_img_url"
+}

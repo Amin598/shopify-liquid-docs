@@ -1,0 +1,38 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [],
+  "summary": "All of the [images](/docs/api/liquid/objects/image) that have been [uploaded](https://help.shopify.com/manual/online-store/images/theme-images#upload-images)\nto a store.",
+  "name": "images",
+  "examples": [
+    {
+      "name": "",
+      "description": "You can access images from the `images` array by their filename.\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ images['potions-header.png'] | image_url: width: 300 | image_tag }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "array",
+      "name": "",
+      "description": "",
+      "array_value": "image"
+    }
+  ]
+}

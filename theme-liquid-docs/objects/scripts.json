@@ -1,0 +1,48 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "There can be only one active script of each type. Currently, the only type accessible in Liquid is\n`cart_calculate_line_items`.\n\n&gt; Tip:\n&gt; To learn more about Shopify Scripts and the Script Editor, visit the [Shopify Help Center](https://help.shopify.com/manual/checkout-settings/script-editor).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If no line item script is currently active, then `nil` is returned.",
+      "examples": [
+        {
+          "name": "Advertise the currently active line item script",
+          "description": "",
+          "syntax": "",
+          "path": "/",
+          "raw_liquid": "{% if scripts.cart_calculate_line_items %}\n  &lt;p&gt;Don't miss our current sale: &lt;strong&gt;{{ scripts.cart_calculate_line_items.name }}&lt;/strong&gt;&lt;/p&gt;\n{% endif %}",
+          "parameter": false,
+          "display_type": "text",
+          "show_data_tab": true
+        }
+      ],
+      "return_type": [
+        {
+          "type": "script",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The active line item script.",
+      "name": "cart_calculate_line_items"
+    }
+  ],
+  "summary": "The active scripts, of each script type, on the store.\n&gt; Caution:\n&gt; Shopify Scripts will be sunset on August 28, 2025. Migrate your existing scripts to [Shopify Functions](/docs/api/functions) before this date.",
+  "name": "scripts",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "scripts",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

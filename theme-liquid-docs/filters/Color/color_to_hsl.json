@@ -1,0 +1,30 @@
+{
+  "category": "color",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "If a color with an alpha component is provided, the color is converted to `HSLA` format.",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ '#EA5AB9' | color_to_hsl }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Converts a CSS color string to `HSL` format.",
+  "syntax": "string | color_to_hsl",
+  "name": "color_to_hsl"
+}

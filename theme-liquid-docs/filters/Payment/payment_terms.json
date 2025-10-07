@@ -1,0 +1,19 @@
+{
+  "category": "payment",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "The `payment_terms` filter must be used on the `form` object within a [product form](/docs/api/liquid/tags/form#form-product) or\n[cart form](/docs/api/liquid/tags/form#form-cart).\n\n```liquid\n{% form 'product', product %}\n  {{ form | payment_terms }}\n{% endform %}\n```\n\n```liquid\n{% form 'cart', cart %}\n  {{ form | payment_terms }}\n{% endform %}\n```",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [],
+  "summary": "Generates the HTML for the [Shop Pay Installments banner](/themes/pricing-payments/installments).",
+  "syntax": "form | payment_terms",
+  "name": "payment_terms"
+}

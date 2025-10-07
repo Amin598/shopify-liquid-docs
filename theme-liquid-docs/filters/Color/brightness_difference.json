@@ -1,0 +1,40 @@
+{
+  "category": "color",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; For accessibility best practices, it's recommended to have a minimum brightness difference of 125.",
+  "parameters": [
+    {
+      "description": "A color to compare with the provided color.",
+      "name": "color",
+      "positional": true,
+      "required": true,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "number",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ '#E800B0' | brightness_difference: '#FECEE9' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Calculates the [perceived brightness difference](https://www.w3.org/WAI/ER/WD-AERT/#color-contrast) between two colors.",
+  "syntax": "string | brightness_difference: string",
+  "name": "brightness_difference"
+}

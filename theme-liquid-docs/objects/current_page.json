@@ -1,0 +1,38 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "The `current_page` object has a value of 1 for non-paginated resources.",
+  "properties": [],
+  "summary": "The current page number.",
+  "name": "current_page",
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/collections/ingredients?page=2",
+      "raw_liquid": "{{ page_title }}{% unless current_page == 1 %} - Page {{ current_page }}{% endunless %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "number",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ]
+}

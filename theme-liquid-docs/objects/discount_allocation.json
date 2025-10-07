@@ -1,0 +1,62 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "line_item",
+        "property": "discount_allocations"
+      },
+      {
+        "object": "shipping_method",
+        "property": "discount_allocations"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "To learn about how to display discounts in your theme, refer to [Discounts](/themes/pricing-payments/discounts).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "discount_application",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The discount application that applies the discount to the item.",
+      "name": "discount_application"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The value is output in the customer's local (presentment) currency.\n\nFor currencies without subunits, such as JPY and KRW, tenths and hundredths of a unit are appended. For example, 1000 Japanese yen is output as 100000.\n\n&gt; Tip:\n&gt; Use [money filters](/docs/api/liquid/filters/money-filters) to output a formatted amount.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The amount that the item is discounted by in the currency's subunit.",
+      "name": "amount"
+    }
+  ],
+  "summary": "Information about how a discount affects an item.",
+  "name": "discount_allocation",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "customer.orders[2].line_items[0].discount_allocations[0]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

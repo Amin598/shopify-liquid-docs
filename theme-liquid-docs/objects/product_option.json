@@ -1,0 +1,90 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "product",
+        "property": "options_with_values"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the product option.",
+      "name": "name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The 1-based index of the product option in the [`product.options_with_values` array](/docs/api/liquid/objects/product#product-options_with_values).",
+      "name": "position"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "product_option_value"
+        }
+      ],
+      "summary": "The possible values for the product option.",
+      "name": "values"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If no value is currently selected, then the first available variant is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The currently selected product option value.",
+      "name": "selected_value"
+    }
+  ],
+  "summary": "A product option, such as size or color.",
+  "name": "product_option",
+  "examples": [],
+  "json_data": {
+    "path": "/products/health-potion",
+    "handle": "product.options_with_values[0]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

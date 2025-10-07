@@ -1,0 +1,86 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "metafield",
+        "property": "value"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; To learn about metafield types, refer to [Metafield types](/apps/metafields/types).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "dimension",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "volume",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "weight",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The measurement type.",
+      "name": "type"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The measurement value.",
+      "name": "value"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The measurement unit.",
+      "name": "unit"
+    }
+  ],
+  "summary": "A measurement from one of the following metafield types:\n\n- `dimension`\n- `volume`\n- `weight`",
+  "name": "measurement",
+  "examples": [],
+  "json_data": {
+    "path": "/products/dandelion-milk",
+    "handle": "product.metafields.details.milk_container_volume.value",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

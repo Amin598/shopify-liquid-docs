@@ -1,0 +1,38 @@
+{
+  "access": {
+    "global": true,
+    "parents": [],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [],
+  "summary": "All of the blogs in the store.",
+  "name": "blogs",
+  "examples": [
+    {
+      "name": "",
+      "description": "You can use `blogs` to access a blog by its [handle](/docs/api/liquid/basics#handles).\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{% for article in blogs.potion-notions.articles %}\n  {{- article.title | link_to: article.url }}\n{% endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "array",
+      "name": "",
+      "description": "",
+      "array_value": "blog"
+    }
+  ]
+}

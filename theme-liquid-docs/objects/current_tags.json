@@ -1,0 +1,30 @@
+{
+  "access": {
+    "global": false,
+    "parents": [],
+    "template": [
+      "blog",
+      "collection"
+    ]
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "You can [add tags](https://help.shopify.com/en/manual/shopify-admin/productivity-tools/using-tags) to articles and\nproducts. Article tags can be used to [filter a blog page](/themes/architecture/templates/blog#filter-articles-by-tag)\nto show only articles with specific tags. Similarly, product tags can be used to [filter a collection page](/themes/navigation-search/filtering/tag-filtering)\nto show only products with specific tags.",
+  "properties": [],
+  "summary": "The currently applied tags.",
+  "name": "current_tags",
+  "examples": [],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": [
+    {
+      "type": "array",
+      "name": "",
+      "description": "",
+      "array_value": "string"
+    }
+  ]
+}

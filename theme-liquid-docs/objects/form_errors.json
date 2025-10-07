@@ -1,0 +1,76 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "form",
+        "property": "errors"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "The following table outlines the strings that can be returned and the reason that they would be:\n\n| Form property name | Return reason |\n| --- | --- |\n| `author` | There were issues with required name fields. |\n| `body` | There were issues with required text content fields. |\n| `email` | There were issues with required email fields. |\n| `form` | There were general issues with the form. |\n| `password` | There were issues with required password fields. |",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "You can access a specific message in the array by using a specific error from the `form_errors` array as a key.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "string"
+        }
+      ],
+      "summary": "The translated error messages for each value in the `form_errors` array.",
+      "name": "messages"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "You can access a specific field in the array by using a specific error from the `form_errors` array as a key.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "string"
+        }
+      ],
+      "summary": "The translated names for each value in the `form_errors` array.",
+      "name": "translated_fields"
+    }
+  ],
+  "summary": "The error category strings for errors from a form created by a [`form` tag](/docs/api/liquid/tags/form).",
+  "name": "form_errors",
+  "examples": [
+    {
+      "name": "Output form errors",
+      "description": "You can output the name of the field related to the error, and the error message, by using the error as a key to access the `translated_fields` and `messages` properties.\n\n```liquid\n&lt;ul&gt;\n  {% for error in form.errors %}\n    &lt;li&gt;\n      {% if error == 'form' %}\n        {{ form.errors.messages[error] }}\n      {% else %}\n        {{ form.errors.translated_fields[error] }} - {{ form.errors.messages[error] }}\n      {% endif %}\n    &lt;/li&gt;\n  {% endfor %}\n&lt;/ul&gt;\n```\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": "{\"messages\":{},\"translated_fields\":{}}"
+  },
+  "return_type": [
+    {
+      "type": "array",
+      "name": "",
+      "description": "",
+      "array_value": "string"
+    }
+  ]
+}

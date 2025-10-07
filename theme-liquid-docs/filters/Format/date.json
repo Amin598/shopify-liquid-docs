@@ -1,0 +1,70 @@
+{
+  "category": "format",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "The `date` filter accepts the same parameters as Ruby's strftime method for formatting the date. For a list of shorthand\nformats, refer to the [Ruby documentation](https://ruby-doc.org/core-3.1.1/Time.html#method-i-strftime) or\n[strftime reference and sandbox](http://www.strfti.me/).",
+  "parameters": [
+    {
+      "description": "The desired date format.",
+      "name": "format",
+      "positional": false,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/blogs/potion-notions/how-to-tell-if-you-have-run-out-of-invisibility-potion",
+      "raw_liquid": "{{ article.created_at | date: '%B %d, %Y' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "The current date",
+      "description": "You can apply the `date` filter to the keywords `'now'` and `'today'` to output the current timestamp.\n\n&gt; Note:\n&gt; The timestamp will reflect the time that the Liquid was last rendered. Because of this, the timestamp might not be updated for every page view, depending on the context and caching.\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ 'now' | date: '%B %d, %Y' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "format",
+      "description": "Specify a locale-aware date format. You can use the following formats:\n\n- `abbreviated_date`\n- `basic`\n- `date`\n- `date_at_time`\n- `default`\n- `on_date`\n- `short` (deprecated)\n- `long` (deprecated)\n\n&gt; Note:\n&gt; You can also [define custom formats](/docs/api/liquid/filters/date-setting-format-options-in-locale-files) in your theme's locale files.\n",
+      "syntax": "string | date: format: string",
+      "path": "/blogs/potion-notions/how-to-tell-if-you-have-run-out-of-invisibility-potion",
+      "raw_liquid": "{{ article.created_at | date: format: 'abbreviated_date' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "Setting format options in locale files",
+      "description": "You can define custom date formats in your [theme's storefront locale files](/themes/architecture/locales/storefront-locale-files). These custom formats should be included in a `date_formats` category:\n\n```json\n\"date_formats\": {\n  \"month_day_year\": \"%B %d, %Y\"\n}\n```\n",
+      "syntax": "",
+      "path": "/blogs/potion-notions/how-to-tell-if-you-have-run-out-of-invisibility-potion",
+      "raw_liquid": "{{ article.created_at | date: format: 'month_day_year' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Converts a timestamp into another date format.",
+  "syntax": "string | date: string",
+  "name": "date"
+}

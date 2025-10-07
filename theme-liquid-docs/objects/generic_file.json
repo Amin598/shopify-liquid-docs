@@ -1,0 +1,122 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "metafield",
+        "property": "value"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; To learn about metafield types, refer to [Metafield types](/apps/metafields/types).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The [CDN URL](/themes/best-practices/performance/platform#shopify-cdn) for the file.",
+      "name": "url"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The ID of the file.",
+      "name": "id"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The media type of the model. Always returns `generic_file`.",
+      "name": "media_type"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "image",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "A preview image for the file.",
+      "name": "preview_image"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If the source is a [`file_reference` metafield](/apps/metafields/types), then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The position of the media in the [`product.media` array](/docs/api/liquid/objects/product#product-media).",
+      "name": "position"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The alt text of the media.",
+      "name": "alt"
+    }
+  ],
+  "summary": "A file from a `file_reference` type [metafield](/docs/api/liquid/objects/metafield) that is neither an image or video.",
+  "name": "generic_file",
+  "examples": [],
+  "json_data": {
+    "path": "/products/health-potion",
+    "handle": "product.metafields.information.disclaimers.value",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

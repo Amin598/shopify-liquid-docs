@@ -1,0 +1,59 @@
+{
+  "category": "color",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "The following table outlines valid color components, and the value range for their modifications:\n\n| Component | Value range |\n| --- | --- |\n| &lt;ul&gt;&lt;li&gt;`red`&lt;/li&gt;&lt;li&gt;`green`&lt;/li&gt;&lt;li&gt;`blue`&lt;/li&gt;&lt;/ul&gt; | An integer between 0 and 255 |\n| `alpha` | A decimal between 0 and 1 |\n| `hue` | An integer between 0 and 360 |\n| &lt;ul&gt;&lt;li&gt;`saturation`&lt;li&gt;`lightness`&lt;/li&gt;&lt;/ul&gt; | An integer between 0 and 100 |",
+  "parameters": [
+    {
+      "description": "The color component that you want to modify.",
+      "name": "color_component",
+      "positional": true,
+      "required": true,
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "description": "The amount to modify the supplied color component by.",
+      "name": "modification_value",
+      "positional": true,
+      "required": true,
+      "types": [
+        "number"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ '#EA5AB9' | color_modify: 'red', 255 }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "",
+      "description": "The format of the modified color depends on the component being modified. For example, if you modify the `alpha` component of a color in hexadecimal format, then the modified color will be in `rgba()` format.\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ '#EA5AB9' | color_modify: 'alpha', 0.85 }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Modifies a specific color component of a given color by a specific amount.",
+  "syntax": "string | color_modify: string, number",
+  "name": "color_modify"
+}

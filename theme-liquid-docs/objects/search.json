@@ -1,0 +1,182 @@
+{
+  "access": {
+    "global": false,
+    "parents": [],
+    "template": [
+      "search"
+    ]
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "To learn about storefront search and how to include it in your theme, refer to [Storefront search](/themes/navigation-search/search).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "&gt; Tip:\n&gt; Use the [`highlight` filter](/docs/api/liquid/filters/highlight) to highlight the search terms in search result content.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The entered search terms.",
+      "name": "terms"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "Only filters that are relevant to the current search results are returned. If the search results contain more than 1000\nproducts, then the array will be empty.\n\n&gt; Tip:\n&gt; To learn about how to set up filters in the admin, visit the [Shopify Help Center](https://help.shopify.com/manual/online-store/themes/customizing-themes/storefront-filters).",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "filter"
+        }
+      ],
+      "summary": "The filters that have been set up on the search page.",
+      "name": "filters"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if a search was successfully performed. Returns `false` if not.",
+      "name": "performed"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "An item can be an [`article`](/docs/api/liquid/objects/article), a [`page`](/docs/api/liquid/objects/page), or a\n[`product`](/docs/api/liquid/objects/product).\n\n&gt; Tip:\n&gt; Use the [paginate](/docs/api/liquid/tags/paginate) tag to choose how many results to show per page, up to a limit of 50.",
+      "examples": [
+        {
+          "name": "Search result `object_type`",
+          "description": "Search results have an additional `object_type` property that returns the object type of the result.",
+          "syntax": "",
+          "path": "/search?q=potion",
+          "raw_liquid": "{% for item in search.results %}\n&lt;!-- Result {{ forloop.index }}--&gt;\n&lt;h3&gt;\n  {{ item.title | link_to: item.url }}\n&lt;/h3&gt;\n\n{% if item.object_type == 'article' -%}\n  {%- comment -%}\n     'item' is an article\n     All article object properties can be accessed.\n  {%- endcomment -%}\n\n  {% if item.image -%}\n    &lt;div class=\"result-image\"&gt;\n      &lt;a href=\"{{ item.url }}\" title=\"{{ item.title | escape }}\"&gt;\n        {{ item | image_url: width: 100 | image_tag }}\n       &lt;/a&gt;\n    &lt;/div&gt;\n   {% endif %}\n{%- elsif item.object_type == 'page' -%}\n  {%- comment -%}\n    'item' is a page.\n     All page object properties can be accessed.\n  {%- endcomment -%}\n{%- else -%}\n  {%- comment -%}\n     'item' is a product.\n     All product object properties can be accessed.\n  {%- endcomment -%}\n\n  {%- if item.featured_image -%}\n    &lt;div class=\"result-image\"&gt;\n       &lt;a href=\"{{ item.url }}\" title=\"{{ item.title | escape }}\"&gt;\n         {{ item.featured_image | image_url: width: 100 | image_tag }}\n      &lt;/a&gt;\n    &lt;/div&gt;\n  {% endif %}\n{%- endif -%}\n\n&lt;span&gt;{{ item.content | strip_html | truncatewords: 40 | highlight: search.terms }}&lt;/span&gt;\n{% endfor %}",
+          "parameter": false,
+          "display_type": "text",
+          "show_data_tab": true
+        }
+      ],
+      "return_type": [
+        {
+          "type": "untyped",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The search result items.",
+      "name": "results"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The number of results.",
+      "name": "results_count"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [
+        {
+          "name": "Output the sort options",
+          "description": "",
+          "syntax": "",
+          "path": "/search?q=potion",
+          "raw_liquid": "{%- assign sort_by = search.sort_by | default: search.default_sort_by -%}\n\n&lt;select&gt;\n{%- for option in search.sort_options %}\n  &lt;option\n    value=\"{{ option.value }}\"\n    {%- if option.value == sort_by %}\n      selected=\"selected\"\n    {%- endif %}\n  &gt;\n    {{ option.name }}\n  &lt;/option&gt;\n{% endfor -%}\n&lt;/select&gt;",
+          "parameter": false,
+          "display_type": "text",
+          "show_data_tab": true
+        }
+      ],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "sort_option"
+        }
+      ],
+      "summary": "The available sorting options for the search results.",
+      "name": "sort_options"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If there's no `sort_by` URL parameter, then the value is `nil`.",
+      "examples": [],
+      "return_type": [],
+      "summary": "The sort order of the search results. This is determined by the `sort_by` URL parameter.",
+      "name": "sort_by"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The default sort order of the search results, which is `relevance`.",
+      "name": "default_sort_by"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "A search can be performed on the following object types:\n\n- [`article`](/docs/api/liquid/objects/article)\n- [`page`](/docs/api/liquid/objects/page)\n- [`product`](/docs/api/liquid/objects/product)\n\n&gt; Note:\n&gt; The types are determined by the [`type` query parameter](/api/ajax/reference/predictive-search#query-parameters).",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "string"
+        }
+      ],
+      "summary": "The object types that the search was performed on.",
+      "name": "types"
+    }
+  ],
+  "summary": "Information about a storefront search query.",
+  "name": "search",
+  "examples": [],
+  "json_data": {
+    "path": "/search?q=potion",
+    "handle": "search",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

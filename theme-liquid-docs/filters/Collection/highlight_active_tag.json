@@ -1,0 +1,30 @@
+{
+  "category": "collection",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/collections/sale-potions/extra-potent",
+      "raw_liquid": "{% for tag in collection.all_tags %}\n  {{- tag | highlight_active_tag | link_to_tag: tag }}\n{% endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Wraps a given tag within the [`collection` object](https://shopify.dev/docs/api/liquid/objects/collection) in an HTML `&lt;span&gt;` tag, with a `class` attribute of `active`, if the tag is currently active. Only\napplies to collection tags.",
+  "syntax": "string | highlight_active_tag",
+  "name": "highlight_active_tag"
+}

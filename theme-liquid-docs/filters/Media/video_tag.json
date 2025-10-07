@@ -1,0 +1,60 @@
+{
+  "category": "media",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Note:\n&gt; When `mp4` videos are uploaded, Shopify generates an `m3u8` file as an additional [`video_source`](/docs/api/liquid/objects/video_source).\n&gt; An `m3u8` file enables video players to leverage [HTTP live streaming (HLS)](https://developer.apple.com/streaming/),\n&gt; resulting in an optimized video experience based on the user's internet connection. If loop is enabled, the HLS source is not used\n&gt; in order to allow progessive download to cache the video.\n&gt;\n&gt; If the `m3u8` source isn't supported, then the player falls back to the `mp4` source.",
+  "parameters": [
+    {
+      "description": "The dimensions of the video's poster image.",
+      "name": "image_size",
+      "positional": false,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/potion-beats",
+      "raw_liquid": "{% for media in product.media %}\n  {% if media.media_type == 'video' %}\n    {{ media | video_tag }}\n  {% endif %}\n{% endfor %}",
+      "parameter": false,
+      "display_type": "html",
+      "show_data_tab": false
+    },
+    {
+      "name": "image_size",
+      "description": "Specify the dimensions of the video's poster image in pixels.",
+      "syntax": "media | video_tag: image_size: string",
+      "path": "/products/potion-beats",
+      "raw_liquid": "{% for media in product.media %}\n  {% if media.media_type == 'video' %}\n    {{ media | video_tag: image_size: '400x' }}\n  {% endif %}\n{% endfor %}",
+      "parameter": true,
+      "display_type": "html",
+      "show_data_tab": false
+    },
+    {
+      "name": "Optional supported HTML5 attributes",
+      "description": "`video_tag` supports all [HTML5 video attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video#attributes).\nFor example:\n\n| Attribute | Value |\n| --- | --- |\n| `autoplay` | Whether to automatically play the video after it’s loaded. Accepted values:`true`,`false`|\n| `loop` | Whether to loop the video. Accepted values:`true`,`false`|\n| `muted` | Whether to mute the video’s audio. Accepted values:`true`,`false`|\n| `controls` | Whether a user can control the video playback. Accepted values:`true`,`false`|\n",
+      "syntax": "media | video_tag: attribute: boolean",
+      "path": "/products/potion-beats",
+      "raw_liquid": "{% for media in product.media %}\n  {% if media.media_type == 'video' %}\n    {{ media | video_tag: autoplay: true, loop: true, muted: true, controls: true }}\n  {% endif %}\n{% endfor %}",
+      "parameter": true,
+      "display_type": "html",
+      "show_data_tab": false
+    }
+  ],
+  "summary": "Generates an HTML `&lt;video&gt;` tag for a given video.",
+  "syntax": "media | video_tag",
+  "name": "video_tag"
+}

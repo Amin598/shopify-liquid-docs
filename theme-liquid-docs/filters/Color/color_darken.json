@@ -1,0 +1,40 @@
+{
+  "category": "color",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [
+    {
+      "description": "The amount to darken the provided color by.",
+      "name": "percent",
+      "positional": true,
+      "required": true,
+      "types": [
+        "number"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ '#EA5AB9' | color_darken: 30 }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Darkens a given color by a specific percentage. The percentage must be between 0 and 100.",
+  "syntax": "string | color_darken: number",
+  "name": "color_darken"
+}

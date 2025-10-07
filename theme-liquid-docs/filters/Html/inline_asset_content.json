@@ -1,0 +1,30 @@
+{
+  "category": "html",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Note:\n&gt; The asset size must be less than 15KB to be inlined.\n&gt;",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ 'icon.svg' | inline_asset_content }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Outputs the content of an asset inline in the template. The asset must be either a SVG, JS, or CSS file.",
+  "syntax": "asset_name | inline_asset_content",
+  "name": "inline_asset_content"
+}

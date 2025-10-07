@@ -1,0 +1,30 @@
+{
+  "category": "string",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Caution:\n&gt; The `pluralize` filter applies English pluralization rules to determine which string to output. You shouldn't use this\n&gt; filter on non-English strings because it could lead to incorrect pluralizations.",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/cart",
+      "raw_liquid": "Cart item count: {{ cart.item_count }} {{ cart.item_count | pluralize: 'item', 'items' }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Outputs the singular or plural version of a string based on a given number.",
+  "syntax": "number | pluralize: string, string",
+  "name": "pluralize"
+}

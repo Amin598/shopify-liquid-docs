@@ -1,0 +1,90 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "selling_plan_group",
+        "property": ""
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the option.",
+      "name": "name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The 1-based index of the option in the [`selling_plan_group.options` array](/docs/api/liquid/objects/selling_plan_group#selling_plan_group-options).",
+      "name": "position"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "string"
+        }
+      ],
+      "summary": "The values of the option.",
+      "name": "values"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If no selling plan is currently selected, then `nil` is returned.\n\n&gt; Note:\n&gt; The selected selling plan is determined by the `selling_plan` URL parameter.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The option value of the currently selected selling plan.",
+      "name": "selected_value"
+    }
+  ],
+  "summary": "Information about a specific option in a [selling plan group](/docs/api/liquid/objects/selling_plan_group).",
+  "name": "selling_plan_group_option",
+  "examples": [],
+  "json_data": {
+    "path": "/products/health-potion",
+    "handle": "product.selling_plan_groups[0].options[0]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

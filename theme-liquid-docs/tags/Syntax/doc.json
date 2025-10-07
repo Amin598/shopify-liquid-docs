@@ -1,0 +1,12 @@
+{
+  "category": "syntax",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "The `doc` tag allows developers to include documentation within Liquid\ntemplates. Any content inside `doc` tags is not rendered or outputted.\nLiquid code inside will be parsed but not executed. This facilitates\ntooling support for features like code completion, linting, and inline\ndocumentation.\n\nFor detailed documentation syntax and examples, see the\n[`LiquidDoc` reference](/docs/storefronts/themes/tools/liquid-doc).",
+  "parameters": [],
+  "summary": "Documents template elements with annotations.",
+  "name": "doc",
+  "syntax": "{% doc %}\n  Renders a message.\n\n  @param {string} foo - A string value.\n  @param {string} [bar] - An optional string value.\n\n  @example\n  {% render 'message', foo: 'Hello', bar: 'World' %}\n{% enddoc %}",
+  "syntax_keywords": [],
+  "examples": []
+}

@@ -1,0 +1,85 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "variant",
+        "property": "quantity_rule"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "If no rule exists, then a default value is returned.\n\nThis rule can be set as part of a [B2B catalog](https://help.shopify.com/manual/b2b/catalogs/quantity-pricing).\n\n&gt; Note:\n&gt; The default quantity rule is `min=1,max=null,increment=1`.",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The minimum order quantity. The default value is `1`.",
+      "name": "min"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "If there is no maximum quantity, then `nil` is returned.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The maximum order quantity.",
+      "name": "max"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The number the order quantity can be incremented by. The default value is `1`.",
+      "name": "increment"
+    }
+  ],
+  "summary": "A variant order quantity rule.",
+  "name": "quantity_rule",
+  "examples": [
+    {
+      "name": "The variant order quantity rule",
+      "description": "",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "{{ product.variants.first.quantity_rule }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": "{\"min\":5,\"max\":100,\"increment\":5}"
+  },
+  "return_type": []
+}

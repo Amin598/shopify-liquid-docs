@@ -1,0 +1,57 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "metafield",
+        "property": "value"
+      },
+      {
+        "object": "store_credit_account",
+        "property": "balance"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; Use [money filters](/docs/api/liquid/filters/money-filters) to output a formatted price.",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "currency",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The customer's local (presentment) currency.",
+      "name": "currency"
+    }
+  ],
+  "summary": "A money value, in the the customer's local (presentment) currency.",
+  "name": "money",
+  "examples": [
+    {
+      "name": "Referencing money objects directly",
+      "description": "When a money object is referenced directly, the money value in cents is returned.\n",
+      "syntax": "",
+      "path": "/products/dried-chamomile",
+      "raw_liquid": "{{ product.metafields.details.price_per_100g.value }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "/products/dried-chamomile",
+    "handle": "product.metafields.details.price_per_100g.value",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

@@ -1,0 +1,48 @@
+{
+  "category": "collection",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [
+    {
+      "description": "attribute [string] [HTML attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes) for the link, passed as `attribute: value`.",
+      "name": "HTML",
+      "positional": true,
+      "required": false,
+      "types": []
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ \"Polina's Potent Potions\" | link_to_vendor }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "HTML attributes",
+      "description": "You can specify [HTML attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#attributes) by including a parameter that matches the attribute name, and the desired value.\n",
+      "syntax": "string | link_to_vendor: attribute: string",
+      "path": "/",
+      "raw_liquid": "{{ \"Polina's Potent Potions\" | link_to_vendor: class: 'link-class' }}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Generates an HTML `&lt;a&gt;` tag with an `href` attribute linking to a [collection page](https://shopify.dev/docs/storefronts/themes/architecture/templates/collection) that lists all products of a given\nproduct vendor.",
+  "syntax": "string | link_to_vendor",
+  "name": "link_to_vendor"
+}

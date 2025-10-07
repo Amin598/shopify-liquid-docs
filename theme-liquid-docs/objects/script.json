@@ -1,0 +1,58 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "scripts",
+        "property": "cart_calculate_line_items"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; To learn more about Shopify Scripts and the Script Editor, visit the [Shopify Help Center](https://help.shopify.com/manual/checkout-settings/script-editor).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The ID of the script.",
+      "name": "id"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the script.",
+      "name": "name"
+    }
+  ],
+  "summary": "Information about a Shopify Script.\n&gt; Caution:\n&gt; Shopify Scripts will be sunset on August 28, 2025. Migrate your existing scripts to [Shopify Functions](/docs/api/functions) before this date.",
+  "name": "script",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "scripts.cart_calculate_line_items",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

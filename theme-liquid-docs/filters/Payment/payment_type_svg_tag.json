@@ -1,0 +1,50 @@
+{
+  "category": "payment",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [
+    {
+      "description": "The desired `class` attribute.",
+      "name": "class",
+      "positional": false,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{% for type in shop.enabled_payment_types -%}\n  {{ type | payment_type_svg_tag }}\n{% endfor %}",
+      "parameter": false,
+      "display_type": "html",
+      "show_data_tab": true
+    },
+    {
+      "name": "class",
+      "description": "Specify the `class` attribute of the `&lt;svg&gt;` tag.",
+      "syntax": "type | payment_type_svg_tag: class: string",
+      "path": "/",
+      "raw_liquid": "{% for type in shop.enabled_payment_types -%}\n  {{ type | payment_type_svg_tag: class: 'custom-class' }}\n{% endfor %}",
+      "parameter": false,
+      "display_type": "html",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Generates an HTML `&lt;svg&gt;` tag for a given [payment type](/docs/api/liquid/objects/shop#shop-enabled_payment_types).",
+  "syntax": "string | payment_type_svg_tag",
+  "name": "payment_type_svg_tag"
+}

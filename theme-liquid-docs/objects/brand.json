@@ -1,0 +1,155 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "remote_shop",
+        "property": "brand"
+      },
+      {
+        "object": "shop",
+        "property": "brand"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The slogan for the brand.",
+      "name": "slogan"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "A short description of the brand.",
+      "name": "short_description"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "image",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The square logo for the brand, resized to 32x32 px.",
+      "name": "favicon_url"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "image",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The square logo for the brand, resized to 32x32 px.",
+      "name": "cover_image"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "image",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The default logo for the brand.",
+      "name": "logo"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "image",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The square logo for the brand.",
+      "name": "square_logo"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "To learn about how to access brand colors, refer to [`brand_color`](/docs/api/liquid/objects/brand_color).",
+      "examples": [],
+      "return_type": [],
+      "summary": "The brand's colors.",
+      "name": "colors"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "Social links are stored in [metafields](/docs/api/liquid/objects/metafield), and can be accessed using the syntax `shop.brand.metafields.social_links.&lt;platform&gt;.value`.\n\n| Platforms |\n| --- |\n| `facebook` |\n| `pinterest` |\n| `instagram` |\n| `tiktok` |\n| `tumblr` |\n| `snapchat` |\n| `vimeo` |",
+      "examples": [
+        {
+          "name": "Access social links",
+          "description": "",
+          "syntax": "",
+          "path": "/",
+          "raw_liquid": "{{ shop.brand.metafields.social_links.twitter.value }}\n{{ shop.brand.metafields.social_links.youtube.value }}",
+          "parameter": false,
+          "display_type": "text",
+          "show_data_tab": true
+        }
+      ],
+      "return_type": [],
+      "summary": "The social links for the brand.",
+      "name": "metafields"
+    }
+  ],
+  "summary": "The [brand assets](https://help.shopify.com/manual/promoting-marketing/managing-brand-assets) for the store.",
+  "name": "brand",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "shop.brand",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

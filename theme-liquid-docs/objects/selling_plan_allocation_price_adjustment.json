@@ -1,0 +1,58 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "selling_plan_allocation",
+        "property": "price_adjustments"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "To learn about how to support selling plans in your theme, refer to [Purchase options](/themes/pricing-payments/purchase-options).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The 1-based index of the price adjustment in the\n[`selling_plan_allocation.price_adjustments` array](/docs/api/liquid/objects/selling_plan_allocation#selling_plan_allocation-price_adjustments).",
+      "name": "position"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "The value is output in the customer's local (presentment) currency.\n\nFor currencies without subunits, such as JPY and KRW, tenths and hundredths of a unit are appended. For example, 1000 Japanese yen is output as 100000.\n\n&gt; Tip:\n&gt; Use [money filters](/docs/api/liquid/filters/money-filters) to output a formatted price.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The price that will be charged for the price adjustment's lifetime, in the currency's subunit.",
+      "name": "price"
+    }
+  ],
+  "summary": "The resulting price from the intent of the associated [`selling_plan_price_adjustment`](/docs/api/liquid/objects/selling_plan_price_adjustment).",
+  "name": "selling_plan_allocation_price_adjustment",
+  "examples": [],
+  "json_data": {
+    "path": "/products/health-potion?variant=39897499828289&amp;selling_plan=2595487809",
+    "handle": "product.selected_selling_plan_allocation.price_adjustments[0]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

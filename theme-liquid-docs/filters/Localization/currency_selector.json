@@ -1,0 +1,69 @@
+{
+  "category": "localization",
+  "deprecated": true,
+  "deprecation_reason": "Deprecated without a direct replacement because the [currency form](/docs/api/liquid/tags/form#form-currency) has also been\ndeprecated. The currency form was replaced by the [localization form](/docs/api/liquid/tags/form#form-localization). Refer to\nthis guide which explains [how to create a country selector](/docs/themes/markets/multiple-currencies-languages#implementing-country-and-language-selectors)\nusing the localization form.",
+  "description": "The `currency_selector` filter must be applied to the [`form` object](/docs/api/liquid/objects/form) within a\n[currency form](/docs/api/liquid/tags/form#form-currency).",
+  "parameters": [
+    {
+      "description": "The desired `class` attribute.",
+      "name": "class",
+      "positional": false,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "description": "The desired `id` attribute.",
+      "name": "id",
+      "positional": false,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{% form 'currency' %}\n  {{ form | currency_selector }}\n{% endform %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "class",
+      "description": "Specify the `class` attribute of the `&lt;select&gt;` element.",
+      "syntax": "form | currency_selector: class: string",
+      "path": "/",
+      "raw_liquid": "{% form 'currency' %}\n  {{ form | currency_selector: class: 'custom-class' }}\n{% endform %}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "id",
+      "description": "Specify the `id` attribute of the `&lt;select&gt;` element.",
+      "syntax": "form | currency_selector: id: string",
+      "path": "/",
+      "raw_liquid": "{% form 'currency' %}\n  {{ form | currency_selector: id: 'custom-id' }}\n{% endform %}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "summary": "Generates an HTML `&lt;select&gt;` element with an option for each currency available on the store.",
+  "syntax": "form | currency_selector",
+  "name": "currency_selector"
+}

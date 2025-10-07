@@ -1,0 +1,122 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "localization",
+        "property": "available_languages"
+      },
+      {
+        "object": "localization",
+        "property": "language"
+      },
+      {
+        "object": "request",
+        "property": "locale"
+      },
+      {
+        "object": "shop",
+        "property": "published_locales"
+      },
+      {
+        "object": "shop",
+        "property": "locale"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "To learn how to offer localization options in your theme, refer to [Support multiple currencies and languages](/themes/internationalization/multiple-currencies-languages).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the locale in the store's primary locale.",
+      "name": "name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the locale in the locale itself.",
+      "name": "endonym_name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The ISO code of the locale in [IETF language tag format](https://en.wikipedia.org/wiki/IETF_language_tag).",
+      "name": "iso_code"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if the locale is the store's primary locale. Returns `false` if not.",
+      "name": "primary"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The relative root URL of the locale.",
+      "name": "root_url"
+    }
+  ],
+  "summary": "A language in a store.",
+  "name": "shop_locale",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "shop.published_locales[0]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

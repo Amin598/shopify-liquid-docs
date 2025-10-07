@@ -1,0 +1,193 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "localization",
+        "property": "available_countries"
+      },
+      {
+        "object": "localization",
+        "property": "country"
+      },
+      {
+        "object": "address",
+        "property": "country"
+      },
+      {
+        "object": "company_address",
+        "property": "country"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "To learn how to use the `country` object to offer localization options in your theme,\nrefer to [Support multiple currencies and languages](/themes/internationalization/multiple-currencies-languages).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the country.",
+      "name": "name"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The ISO code of the country in [ISO 3166-1 (alpha 2) format](https://www.iso.org/glossary-for-iso-3166.html).",
+      "name": "iso_code"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "imperial",
+          "description": "",
+          "array_value": ""
+        },
+        {
+          "type": "string",
+          "name": "metric",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The unit system of the country.",
+      "name": "unit_system"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "currency",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The currency used in the country.",
+      "name": "currency"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "market",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The market that includes this country.",
+      "name": "market"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "boolean",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "Returns `true` if the country is popular for this shop. Otherwise, returns `false`.\nThis can be useful for sorting countries in a country selector.",
+      "name": "popular?"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "Possible values are `Africa`, `Asia`, `Central America`, `Europe`, `North America`, `Oceania`, and `South America`.",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The continent that the country is in.",
+      "name": "continent"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "array",
+          "name": "",
+          "description": "",
+          "array_value": "shop_locale"
+        }
+      ],
+      "summary": "The languages that have been added to the market that this country belongs to.",
+      "name": "available_languages"
+    }
+  ],
+  "summary": "A country supported by the store's localization options.",
+  "name": "country",
+  "examples": [
+    {
+      "name": "Referencing the `country` object directly",
+      "description": "When the country object is referenced directly, `country.name` is returned.\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{% for country in localization.available_countries -%}\n  {{ country }}\n{%- endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    },
+    {
+      "name": "Rendering a flag image",
+      "description": "When the country object is passed to the [`image_url`](/docs/api/liquid/filters#image_url) filter, a [CDN URL](/themes/best-practices/performance/platform#shopify-cdn) for that country’s flag is returned. All country’s flags are SVGs, normalized to an aspect ratio of 4:3.\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ localization.country | image_url: width: 32 | image_tag }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "/",
+    "handle": "localization.country",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

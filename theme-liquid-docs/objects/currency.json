@@ -1,0 +1,94 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "cart",
+        "property": "currency"
+      },
+      {
+        "object": "country",
+        "property": "currency"
+      },
+      {
+        "object": "shop",
+        "property": "enabled_currencies"
+      },
+      {
+        "object": "money",
+        "property": "currency"
+      },
+      {
+        "object": "shop",
+        "property": "money_format"
+      },
+      {
+        "object": "shop",
+        "property": "money_with_currency_format"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The [ISO code](https://www.iso.org/iso-4217-currency-codes.html) of the currency.",
+      "name": "iso_code"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The symbol of the currency.",
+      "name": "symbol"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The name of the currency.",
+      "name": "name"
+    }
+  ],
+  "summary": "Information about a currency, like the ISO code and symbol.",
+  "name": "currency",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "localization.country.currency",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

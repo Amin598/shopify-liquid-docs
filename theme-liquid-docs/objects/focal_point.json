@@ -1,0 +1,69 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "image_presentation",
+        "property": "focal_point"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "The focal point will remain visible when the image is cropped by the\ntheme. [Learn more about supporting focal points in your theme](https://shopify.dev/themes/architecture/settings/input-settings#image-focal-points).\n\n&gt; Tip:\n&gt; Use the [`image_tag`](/docs/api/liquid/filters/image_tag) filter to automatically apply focal point settings to an\n&gt; image on the storefront. This applies the focal point using the `object-position` CSS property.",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The horizontal position of the focal point, as a percent of the image width. Returns `50` if no focal point is set.",
+      "name": "x"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The vertical position of the focal point, as a percent of the image height. Returns `50` if no focal point is set.",
+      "name": "y"
+    }
+  ],
+  "summary": "The focal point for an image.",
+  "name": "focal_point",
+  "examples": [
+    {
+      "name": "Referencing the `focal_point` object directly",
+      "description": "When a `focal_point` object is referenced directly, the coordinates are returned as a string, in the format `X% Y%`.\n",
+      "syntax": "",
+      "path": "/",
+      "raw_liquid": "{{ images['potions-header.png'].presentation.focal_point }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ],
+  "json_data": {
+    "path": "",
+    "handle": "",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

@@ -1,0 +1,118 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "shop",
+        "property": "policies"
+      },
+      {
+        "object": "remote_shop",
+        "property": "shipping_policy"
+      },
+      {
+        "object": "remote_shop",
+        "property": "refund_policy"
+      },
+      {
+        "object": "shop",
+        "property": "refund_policy"
+      },
+      {
+        "object": "shop",
+        "property": "shipping_policy"
+      },
+      {
+        "object": "shop",
+        "property": "privacy_policy"
+      },
+      {
+        "object": "shop",
+        "property": "terms_of_service"
+      },
+      {
+        "object": "shop",
+        "property": "subscription_policy"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The ID of the policy.",
+      "name": "id"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The content of the policy.",
+      "name": "body"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The relative URL of the policy.",
+      "name": "url"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "string",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The title of the policy.",
+      "name": "title"
+    }
+  ],
+  "summary": "A [store policy](https://help.shopify.com/manual/checkout-settings/refund-privacy-tos), such as a privacy or return policy.",
+  "name": "policy",
+  "examples": [],
+  "json_data": {
+    "path": "/",
+    "handle": "shop.policies[0]",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

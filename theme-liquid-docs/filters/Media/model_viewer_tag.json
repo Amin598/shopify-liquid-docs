@@ -1,0 +1,60 @@
+{
+  "category": "media",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "",
+  "parameters": [
+    {
+      "description": "The dimensions of the model viewer's poster image.",
+      "name": "image_size",
+      "positional": false,
+      "required": false,
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/potion-bottle",
+      "raw_liquid": "{% for media in product.media %}\n  {% if media.media_type == 'model' %}\n    {{ media | model_viewer_tag }}\n  {% endif %}\n{% endfor %}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "Model viewer attributes",
+      "description": "By default, the model viewer component has the following attributes:\n\n| Attribute | Value |\n| --- | --- |\n| `alt` | `[alt-text]` - The media's alt text. |\n| `poster` | `[preview-image-url]` - The media's preview image URL. |\n| `camera-controls` | N/A - Allows for controls via mouse/touch. |\n\nYou can override these attributes, or any [supported model viewer component attributes](https://modelviewer.dev/docs/index.html#stagingandcameras-attributes) by adding a parameter that matches the attribute name, and the desired value.\n",
+      "syntax": "media | model_viewer_tag: attribute: string",
+      "path": "/products/potion-bottle",
+      "raw_liquid": "{% for media in product.media %}\n  {% if media.media_type == 'model' %}\n    {{ media | model_viewer_tag: interaction-policy: 'allow-when-focused' }}\n  {% endif %}\n{% endfor %}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": false
+    },
+    {
+      "name": "image_size",
+      "description": "Specify the dimensions of the model's poster image in pixels.",
+      "syntax": "media | model_viewer_tag: image_size: string",
+      "path": "/products/potion-bottle",
+      "raw_liquid": "{% for media in product.media %}\n  {% if media.media_type == 'model' %}\n    {{ media | model_viewer_tag: image_size: '400x' }}\n  {% endif %}\n{% endfor %}",
+      "parameter": true,
+      "display_type": "text",
+      "show_data_tab": false
+    }
+  ],
+  "summary": "Generates a [Google model viewer component](https://modelviewer.dev/) for a given 3D model.",
+  "syntax": "media | model_viewer_tag",
+  "name": "model_viewer_tag"
+}

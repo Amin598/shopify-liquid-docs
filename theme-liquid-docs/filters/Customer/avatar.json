@@ -1,0 +1,19 @@
+{
+  "category": "customer",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; Use with the [`customer.has_avatar?`](/docs/api/liquid/objects/customer#customer-has_avatar?) method to determine if the customer has an avatar.\n\n```liquid\n{{ customer | avatar }}\n```",
+  "parameters": [],
+  "return_type": [
+    {
+      "type": "string",
+      "name": "",
+      "description": "",
+      "array_value": ""
+    }
+  ],
+  "examples": [],
+  "summary": "Generates HTML to render a customer's avatar, if available.",
+  "syntax": "customer | avatar",
+  "name": "avatar"
+}

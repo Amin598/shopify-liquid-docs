@@ -1,0 +1,74 @@
+{
+  "access": {
+    "global": false,
+    "parents": [
+      {
+        "object": "metafield",
+        "property": "value"
+      }
+    ],
+    "template": []
+  },
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "&gt; Tip:\n&gt; To learn about metafield types, refer to [Metafield types](/apps/metafields/types).",
+  "properties": [
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The rating value.",
+      "name": "rating"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The minimum value of the rating scale.",
+      "name": "scale_min"
+    },
+    {
+      "deprecated": false,
+      "deprecation_reason": "",
+      "description": "",
+      "examples": [],
+      "return_type": [
+        {
+          "type": "number",
+          "name": "",
+          "description": "",
+          "array_value": ""
+        }
+      ],
+      "summary": "The maximum value of the rating scale.",
+      "name": "scale_max"
+    }
+  ],
+  "summary": "Information for a [`rating` type](/apps/metafields/types) metafield.",
+  "name": "rating",
+  "examples": [],
+  "json_data": {
+    "path": "/products/health-potion",
+    "handle": "product.metafields.details.rating.value",
+    "data_from_file": ""
+  },
+  "return_type": []
+}

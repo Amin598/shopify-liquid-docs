@@ -1,0 +1,32 @@
+{
+  "category": "variable",
+  "deprecated": false,
+  "deprecation_reason": "",
+  "description": "You can create variables of any [basic type](/docs/api/liquid/basics#types), [object](/docs/api/liquid/objects), or object property.\n\n&gt; Caution:\n&gt; Predefined Liquid objects can be overridden by variables with the same name.\n&gt; To make sure that you can access all Liquid objects, make sure that your variable name doesn't match a predefined object's name.",
+  "parameters": [],
+  "summary": "Creates a new variable.",
+  "name": "assign",
+  "syntax": "{% assign variable_name = value %}",
+  "syntax_keywords": [
+    {
+      "keyword": "variable_name",
+      "description": "The name of the variable being created."
+    },
+    {
+      "keyword": "value",
+      "description": "The value you want to assign to the variable."
+    }
+  ],
+  "examples": [
+    {
+      "name": "",
+      "description": "",
+      "syntax": "",
+      "path": "/products/health-potion",
+      "raw_liquid": "{%- assign product_title = product.title | upcase -%}\n\n{{ product_title }}",
+      "parameter": false,
+      "display_type": "text",
+      "show_data_tab": true
+    }
+  ]
+}
