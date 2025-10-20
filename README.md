@@ -1,1 +1,1 @@
-This is exactly this webpage of the Shopify liquid documantations: https://shopify.dev/docs/api/liquid 
+I fetched all liquid docs with the correct folder structure - these are only avaible as MCP or on the Webpage. This is exactly this webpage of the Shopify liquid documantations: https://shopify.dev/docs/api/liquid 
